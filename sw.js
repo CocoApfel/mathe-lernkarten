@@ -1,6 +1,8 @@
 // Service Worker: speichert die App auf dem Gerät, damit sie offline läuft.
+// Beim Installieren wird jede Datei frisch vom Server geholt (am Browser-Cache vorbei),
+// damit keine alte Fassung in den neuen Cache rutscht.
 // Automatisch erzeugt von werkzeuge/web_bauen.py.
-const CACHE = "matheapfel-587a375595";
+const CACHE = "matheapfel-64c0ba02ab";
 const DATEIEN = [
  "./",
  "HOCHLADEN.txt",
@@ -51,15 +53,26 @@ const DATEIEN = [
  "skizzen/a_wurzel.png",
  "skizzen/a_x2.png",
  "skizzen/a_x3.png",
+ "skizzen/f_doppelte_nullstelle.png",
  "skizzen/f_drachen.png",
  "skizzen/f_dreieck.png",
  "skizzen/f_kreis.png",
  "skizzen/f_kreisring.png",
  "skizzen/f_kreissegment.png",
  "skizzen/f_kreissektor.png",
+ "skizzen/f_kurvenschar.png",
  "skizzen/f_parallelogramm.png",
  "skizzen/f_raute.png",
+ "skizzen/f_sekante.png",
+ "skizzen/f_sekante_tangente.png",
+ "skizzen/f_sym_ursprung.png",
+ "skizzen/f_sym_wendepunkt.png",
+ "skizzen/f_sym_y.png",
+ "skizzen/f_tangente.png",
+ "skizzen/f_tangente_aussen.png",
+ "skizzen/f_tangente_punkt.png",
  "skizzen/f_trapez.png",
+ "skizzen/f_wendetangente.png",
  "skizzen/g_hauptform.png",
  "skizzen/g_mittelpunkt.png",
  "skizzen/g_orthogonal.png",
@@ -76,7 +89,19 @@ const DATEIEN = [
  "skizzen/k_zylinder.png",
  "skizzen/kreuzprodukt.png",
  "skizzen/orthogonal.png",
+ "skizzen/p_achsenschnitt.png",
+ "skizzen/p_ax2_c.png",
+ "skizzen/p_m_n.png",
  "skizzen/p_normalparabeln.png",
+ "skizzen/p_nullstelle_gerade.png",
+ "skizzen/p_nullstellen_anzahl.png",
+ "skizzen/p_scheitel_nullstellen.png",
+ "skizzen/p_scheitelform.png",
+ "skizzen/p_schnitt_geraden.png",
+ "skizzen/p_schnitt_parabel_gerade.png",
+ "skizzen/p_streckung.png",
+ "skizzen/p_verschiebung_d.png",
+ "skizzen/p_zwei_punkte.png",
  "skizzen/punkt_zwischen.png",
  "skizzen/s_baum.png",
  "skizzen/s_glocke.png",
@@ -107,7 +132,7 @@ const DATEIEN = [
 ];
 
 self.addEventListener("install", (e) => {
-  e.waitUntil(caches.open(CACHE).then((c) => c.addAll(DATEIEN)).then(() => self.skipWaiting()));
+  e.waitUntil(caches.open(CACHE).then((c) => c.addAll(DATEIEN.map((u) => new Request(u, { cache: "reload" })))).then(() => self.skipWaiting()));
 });
 self.addEventListener("activate", (e) => {
   e.waitUntil(caches.keys().then((namen) => Promise.all(namen.filter((n) => n !== CACHE).map((n) => caches.delete(n))))

@@ -1,4 +1,4 @@
-/* MatheApfel – Web-App. Die Karten stehen in karten.js (aus src/inhalte.py erzeugt). */
+/* MatheAppfel – Web-App. Die Karten stehen in karten.js (aus src/inhalte.py erzeugt). */
 "use strict";
 
 const ANZAHL_STUFEN = STUFEN.length;
@@ -43,10 +43,35 @@ function formel(tex, display) {
   try { return katex.renderToString(tex, { displayMode: display, throwOnError: false }); }
   catch (e) { return escape(tex); }
 }
+// Eine Formel bricht nie mitten durch, und ein Satzzeichen direkt dahinter
+// (". , : ; ? ! )") bleibt bei der Formel, damit es nicht allein in der nächsten Zeile steht.
 function inline(text) {
-  return text.split(/(\$[^$]+\$)/).map((teil, i) =>
-    i % 2 ? formel(teil.slice(1, -1), false)
-          : escape(teil).replace(/\*\*(.+?)\*\*/g, "<b>$1</b>")).join("");
+  const teile = text.split(/(\$[^$]+\$)/);
+  let html = "";
+  for (let i = 0; i < teile.length; i++) {
+    if (i % 2) {
+      let danach = "";
+      const m = teile[i + 1] && teile[i + 1].match(/^[.,:;?!)]+/);
+      if (m) { danach = m[0]; teile[i + 1] = teile[i + 1].slice(m[0].length); }
+      html += `<span class="f">${formel(teile[i].slice(1, -1), false)}${escape(danach)}</span>`;
+    } else {
+      html += escape(teile[i]).replace(/\*\*(.+?)\*\*/g, "<b>$1</b>");
+    }
+  }
+  return html;
+}
+// Ist eine Formel im Text zu breit für die Zeile, bekommt sie eine eigene Zeile.
+function formelnEinpassen(wurzel) {
+  wurzel.querySelectorAll("p .f").forEach((f) => {
+    const p = f.closest("p");
+    if (f.getBoundingClientRect().width > p.clientWidth * 0.98) f.classList.add("eigen");
+  });
+  // Zu breite Formeln etwas kleiner schreiben (höchstens auf 70 %), damit man nicht schieben muss.
+  wurzel.querySelectorAll(".katex-display, .f.eigen").forEach((d) => {
+    const k = d.querySelector(".katex");
+    const verhaeltnis = d.clientWidth / k.scrollWidth;
+    if (verhaeltnis < 1) d.style.fontSize = Math.max(0.7, verhaeltnis * 0.98) * 100 + "%";
+  });
 }
 function absaetze(text) {
   return text.split("\n\n").map((p) => {
@@ -99,7 +124,7 @@ function zeigen() {
 
 // ---------- Bildschirm 1: die Kategorien ----------
 function start() {
-  titel.textContent = "MatheApfel";
+  titel.textContent = "MatheAppfel";
   zurueckKnopf.style.visibility = "hidden";
   inhalt.innerHTML = "";
   KATEGORIEN.forEach((b, i) => {
@@ -183,7 +208,7 @@ function lernAnsicht() {
   if (k.ueberraschung) {
     const kopf = `<div class="oben"><i>Überraschung</i><span>🍎</span></div>`;
     vorne = `${kopf}<div class="text">${absaetze(k.frage)}</div><div class="unten">nur ein einziges Mal</div>`;
-    hinten = `${kopf}<div class="text">${absaetze(k.antwort)}</div><div class="unten">MatheApfel</div>`;
+    hinten = `${kopf}<div class="text">${absaetze(k.antwort)}</div><div class="unten">MatheAppfel</div>`;
     farbeVorne = "#F6C1BB"; farbeHinten = "#FDE6E3";
     knoepfe = `<button class="weiter" id="weiter">Weiter</button>`;
   } else {
@@ -205,6 +230,7 @@ function lernAnsicht() {
     <div class="hinweis" id="hinweis">Tippe auf die Karte, um sie umzudrehen</div>
     <div class="antwort" id="antwort" style="display:none">${knoepfe}</div></div>`;
   const karte = document.getElementById("karte");
+  formelnEinpassen(karte);
   karte.addEventListener("click", () => {
     karte.classList.toggle("umgedreht");
     document.getElementById("hinweis").style.display = "none";
@@ -247,4 +273,21 @@ function ergebnis() {
 
 // ---------- Start ----------
 zeigen();
-if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js").catch(() => {});
+// Offline-Speicher und automatische Updates
+if ("serviceWorker" in navigator) {
+  let hatteAlteVersion = !!navigator.serviceWorker.controller;
+  let neuLaden = false;
+  const inLernrunde = () => location.hash.startsWith("#/lernen");
+  const jetztNeuLaden = () => { if (neuLaden && !inLernrunde()) { neuLaden = false; location.reload(); } };
+  navigator.serviceWorker.addEventListener("controllerchange", () => {
+    if (!hatteAlteVersion) { hatteAlteVersion = true; return; }  // allererster Besuch: nichts tun
+    neuLaden = true;
+    jetztNeuLaden();                      // mitten in einer Lernrunde erst danach
+  });
+  window.addEventListener("hashchange", jetztNeuLaden);
+  navigator.serviceWorker.register("sw.js", { updateViaCache: "none" }).then((reg) => {
+    const pruefen = () => reg.update().catch(() => {});
+    document.addEventListener("visibilitychange", () => { if (document.visibilityState === "visible") pruefen(); });
+    setInterval(pruefen, 30 * 60 * 1000);
+  }).catch(() => {});
+}

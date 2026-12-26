@@ -59,6 +59,8 @@ button.gross:disabled { opacity: .4; }
 .seite .text > :first-child { margin-top: auto !important; }
 .seite .text > :last-child { margin-bottom: auto !important; }
 .seite .text p { margin: 4px 0; }
+.seite .text .f { white-space: nowrap; }
+.seite .text .f.eigen { display: block; overflow-x: auto; overflow-y: hidden; margin: 4px 0; padding: 2px 0; }
 .seite .text .katex-display { margin: 6px 0; overflow-x: auto; overflow-y: hidden; padding: 2px 0; }
 .seite .text img { max-width: 260px; width: 80%; margin: 10px auto 0; display: block; }
 .seite .unten { display: flex; justify-content: space-between; align-items: center; font-size: 13px; }

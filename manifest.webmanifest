@@ -1,6 +1,6 @@
 {
-  "name": "MatheApfel",
-  "short_name": "MatheApfel",
+  "name": "MatheAppfel",
+  "short_name": "MatheAppfel",
   "description": "Mathe-Lernkarten: Grundlagen, Epoche 11, Analysis, Vektorrechnung und Stochastik",
   "lang": "de",
   "start_url": "./",
