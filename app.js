@@ -1,29 +1,39 @@
-/* Mathe-Lernkarten – Web-App. Die Karten stehen in karten.js (aus src/inhalte.py erzeugt). */
+/* MatheApfel – Web-App. Die Karten stehen in karten.js (aus src/inhalte.py erzeugt). */
 "use strict";
 
-const ANZAHL_STUFEN = 5;
-const SPEICHER_KEY = "mathe-lernkarten-stufen";
-const SYMBOLE = { grundlagen: "±", analysis: "∫", geometrie: "△", vektoren: "→", wahrscheinlichkeit: "⚄" };
+const ANZAHL_STUFEN = STUFEN.length;
+const SPEICHER_KEY = "matheapfel-stufen";
+const GESEHEN_KEY = "matheapfel-ueberraschungen";
+const UEBERRASCHUNG_ALLE = 12; // ungefähr jede 12. Karte eine Überraschung
 
 const inhalt = document.getElementById("inhalt");
 const titel = document.getElementById("titel");
 const zurueckKnopf = document.getElementById("zurueck");
 const menueKnopf = document.getElementById("menue");
 
-// ---------- Lernstufen speichern ----------
-let stufen = {};
-try { stufen = JSON.parse(localStorage.getItem(SPEICHER_KEY)) || {}; } catch (e) { stufen = {}; }
+// ---------- Speichern ----------
+function laden(key, leer) {
+  try { return JSON.parse(localStorage.getItem(key)) || leer; } catch (e) { return leer; }
+}
+let stufen = laden(SPEICHER_KEY, {});
+let gesehen = laden(GESEHEN_KEY, []);
 const stufe = (k) => stufen[k.id] || 1;
 function setzeStufe(k, wert) {
   stufen[k.id] = wert;
   localStorage.setItem(SPEICHER_KEY, JSON.stringify(stufen));
+}
+function alsGesehen(u) {
+  if (!gesehen.includes(u.id)) gesehen.push(u.id);
+  localStorage.setItem(GESEHEN_KEY, JSON.stringify(gesehen));
 }
 function statistik(karten) {
   const z = new Array(ANZAHL_STUFEN).fill(0);
   karten.forEach((k) => z[stufe(k) - 1]++);
   return z;
 }
-const bereich = (id) => BEREICHE.find((b) => b.id === id);
+const kategorie = (id) => KATEGORIEN.find((b) => b.id === id);
+const stufenName = (s) => STUFEN[s - 1].name;
+const stufenFarbe = (s) => STUFEN[s - 1].farbe;
 
 // ---------- Text mit Formeln anzeigen ----------
 function escape(t) {
@@ -56,7 +66,15 @@ function meldung(text) {
 }
 function stufenLeiste(karten) {
   return `<div class="stufen">${statistik(karten).map((z, i) =>
-    `<div style="background: rgba(57,73,171,${0.08 + 0.07 * i})"><b>${z}</b>Stufe ${i + 1}</div>`).join("")}</div>`;
+    `<div style="border-top: 5px solid ${STUFEN[i].farbe}"><b>${z}</b>${escape(STUFEN[i].name)}</div>`).join("")}</div>`;
+}
+function ampelBalken(karten) {
+  const z = statistik(karten), n = karten.length || 1;
+  return `<div class="balken">${z.map((anz, i) =>
+    anz ? `<div style="width:${(100 * anz) / n}%;background:${STUFEN[i].farbe}"></div>` : "").join("")}</div>`;
+}
+function stufenPunkt(s) {
+  return `<span class="punkt" style="background:${stufenFarbe(s)}"></span>`;
 }
 function mischen(liste) {
   for (let i = liste.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [liste[i], liste[j]] = [liste[j], liste[i]]; }
@@ -73,42 +91,42 @@ function zeigen() {
   const teile = location.hash.replace(/^#\/?/, "").split("/");
   menueKnopf.style.visibility = "hidden";
   menueKnopf.onclick = null;
-  if (teile[0] === "bereich" && bereich(teile[1])) return bereichAnsicht(bereich(teile[1]));
-  if (teile[0] === "lernen" && lernrunde && bereich(teile[1])) return lernAnsicht();
-  if (teile[0] === "lernen" && bereich(teile[1])) return gehe(`/bereich/${teile[1]}`);
+  if (teile[0] === "kategorie" && kategorie(teile[1])) return kategorieAnsicht(kategorie(teile[1]));
+  if (teile[0] === "lernen" && lernrunde && kategorie(teile[1])) return lernAnsicht();
+  if (teile[0] === "lernen" && kategorie(teile[1])) return gehe(`/kategorie/${teile[1]}`);
   return start();
 }
 
-// ---------- Bildschirm 1: die 5 Bereiche ----------
+// ---------- Bildschirm 1: die Kategorien ----------
 function start() {
-  titel.textContent = "Mathe-Lernkarten";
+  titel.textContent = "MatheApfel";
   zurueckKnopf.style.visibility = "hidden";
   inhalt.innerHTML = "";
-  BEREICHE.forEach((b, i) => {
+  KATEGORIEN.forEach((b, i) => {
     const n = b.karten.length;
-    const sicher = b.karten.filter((k) => stufe(k) === ANZAHL_STUFEN).length;
+    const fertig = b.karten.filter((k) => stufe(k) === ANZAHL_STUFEN).length;
     const kachel = el(`<div class="kachel">
-      <div class="symbol">${SYMBOLE[b.id] || "∑"}</div>
-      <div class="mitte"><div class="name">${i + 1}. ${escape(b.name)}</div>
-        <div class="info">${n} Karten · ${sicher} sicher gelernt</div>
-        <div class="balken"><div style="width:${n ? (100 * sicher) / n : 0}%"></div></div></div>
+      <div class="symbol" style="background:${b.frage}">${i + 1}</div>
+      <div class="mitte"><div class="name">${escape(b.name)}</div>
+        <div class="info">${n} Karten · ${fertig} ${escape(stufenName(ANZAHL_STUFEN))}</div>
+        ${ampelBalken(b.karten)}</div>
       <div style="color:#999;font-size:22px">›</div></div>`);
-    kachel.addEventListener("click", () => gehe(`/bereich/${b.id}`));
+    kachel.addEventListener("click", () => gehe(`/kategorie/${b.id}`));
     inhalt.appendChild(kachel);
   });
   inhalt.appendChild(el(`<div class="fuss">Dein Lernstand wird nur auf diesem Gerät gespeichert.</div>`));
 }
 
-// ---------- Bildschirm 2: ein Bereich ----------
-function bereichAnsicht(b) {
+// ---------- Bildschirm 2: eine Kategorie ----------
+function kategorieAnsicht(b) {
   titel.textContent = b.name;
   zurueckKnopf.style.visibility = "visible";
   menueKnopf.style.visibility = "visible";
   menueKnopf.onclick = () => {
-    if (confirm(`Lernstand für „${b.name}“ zurücksetzen? Alle Karten kommen wieder auf Stufe 1.`)) {
+    if (confirm(`Lernstand für „${b.name}“ zurücksetzen? Alle Karten kommen wieder auf „${stufenName(1)}“.`)) {
       b.karten.forEach((k) => setzeStufe(k, 1));
-      bereichAnsicht(b);
-      meldung("Alle Karten sind wieder auf Stufe 1");
+      kategorieAnsicht(b);
+      meldung(`Alle Karten stehen wieder auf „${stufenName(1)}“`);
     }
   };
   const hatKarten = b.karten.length > 0;
@@ -125,50 +143,80 @@ function bereichAnsicht(b) {
       inhalt.appendChild(el(`<div class="thema">${escape(k.thema)}</div>`));
       letztesThema = k.thema;
     }
-    const zeile = el(`<div class="zeile"><div class="nr">${k.nr}</div>
-      <div class="frage">${inline(k.frage.split("\n\n")[0])}</div><div class="stufe">Stufe ${stufe(k)}</div></div>`);
+    const zeile = el(`<div class="zeile"><div class="nr" style="background:${b.frage}">${k.nr.slice(b.kurz.length)}</div>
+      <div class="frage">${inline(k.frage.split("\n\n")[0])}</div>
+      <div class="stufe" title="${escape(stufenName(stufe(k)))}">${stufenPunkt(stufe(k))}</div></div>`);
     zeile.addEventListener("click", () => starteRunde(b, false, [k]));
     inhalt.appendChild(zeile);
   });
-  if (!hatKarten) inhalt.appendChild(el(`<div class="leer">In diesem Bereich gibt es noch keine Karten.</div>`));
+  if (!hatKarten) inhalt.appendChild(el(`<div class="leer">In dieser Kategorie gibt es noch keine Karten.</div>`));
+}
+
+function ueberraschungenEinmischen(karten) {
+  const offen = mischen(UEBERRASCHUNGEN.filter((u) => !gesehen.includes(u.id)));
+  const anzahl = Math.min(offen.length, Math.floor(karten.length / UEBERRASCHUNG_ALLE));
+  for (let i = 0; i < anzahl; i++) {
+    const pos = 2 + Math.floor(Math.random() * (karten.length - 2));
+    karten.splice(pos, 0, { ...offen[i], ueberraschung: true });
+  }
+  return karten;
 }
 
 function starteRunde(b, nurOffene, auswahl) {
   let karten = auswahl || b.karten.filter((k) => !nurOffene || stufe(k) < ANZAHL_STUFEN);
-  if (!karten.length) { meldung("Super! Alle Karten sind schon auf Stufe 5."); return; }
-  if (!auswahl) karten = mischen([...karten]).sort((x, y) => stufe(x) - stufe(y));
-  lernrunde = { bereich: b, karten, pos: 0, richtig: 0, falsch: [] };
+  if (!karten.length) { meldung(`Super! Alle Karten sind schon „${stufenName(ANZAHL_STUFEN)}“.`); return; }
+  if (!auswahl) karten = ueberraschungenEinmischen(mischen([...karten]).sort((x, y) => stufe(x) - stufe(y)));
+  lernrunde = { kategorie: b, karten, pos: 0, richtig: 0, falsch: [] };
   gehe(`/lernen/${b.id}/${Date.now()}`);
 }
 
 // ---------- Bildschirm 3: Lernen ----------
 function lernAnsicht() {
-  const r = lernrunde, b = r.bereich;
+  const r = lernrunde, b = r.kategorie;
   titel.textContent = b.name;
   zurueckKnopf.style.visibility = "visible";
   if (r.pos >= r.karten.length) return ergebnis();
   const k = r.karten[r.pos];
-  const bild = k.bild ? `<img src="skizzen/${encodeURIComponent(k.bild)}" alt="Skizze">` : "";
-  const kopfzeile = `<div class="oben"><i>${escape(k.thema || b.name)}</i><span>%S</span></div>`;
+  const echte = r.karten.filter((x) => !x.ueberraschung);
+  const nummer = echte.indexOf(k) + 1;
+  let vorne, hinten, farbeVorne, farbeHinten, knoepfe;
+  if (k.ueberraschung) {
+    const kopf = `<div class="oben"><i>Überraschung</i><span>🍎</span></div>`;
+    vorne = `${kopf}<div class="text">${absaetze(k.frage)}</div><div class="unten">nur ein einziges Mal</div>`;
+    hinten = `${kopf}<div class="text">${absaetze(k.antwort)}</div><div class="unten">MatheApfel</div>`;
+    farbeVorne = "#F6C1BB"; farbeHinten = "#FDE6E3";
+    knoepfe = `<button class="weiter" id="weiter">Weiter</button>`;
+  } else {
+    const bild = k.bild ? `<img src="skizzen/${encodeURIComponent(k.bild)}" alt="Skizze">` : "";
+    const kopf = (s) => `<div class="oben"><i>${escape(k.thema || b.name)}</i><span>${s}</span></div>`;
+    const fuss = `<div class="unten"><span class="stufe-info">${stufenPunkt(stufe(k))}${escape(stufenName(stufe(k)))}</span><span>${escape(k.nr)}</span></div>`;
+    vorne = `${kopf("Frage")}<div class="text">${absaetze(k.frage)}</div>${fuss}`;
+    hinten = `${kopf("Lösung")}<div class="text">${absaetze(k.antwort)}${bild}</div>${fuss}`;
+    farbeVorne = b.frage; farbeHinten = b.antwort;
+    knoepfe = `<button class="nein" id="nein">✕ Nicht gewusst</button><button class="ja" id="ja">✓ Gewusst</button>`;
+  }
   inhalt.innerHTML = `<div class="lernen">
     <div class="fortschritt"><div style="width:${(100 * r.pos) / r.karten.length}%"></div></div>
-    <div class="zaehler">Karte ${r.pos + 1} von ${r.karten.length}</div>
+    <div class="zaehler">${k.ueberraschung ? "Eine kleine Überraschung" : `Karte ${nummer} von ${echte.length}`}</div>
     <div class="karte" id="karte"><div class="karte-innen">
-      <div class="seite vorne">${kopfzeile.replace("%S", "Frage")}<div class="text">${absaetze(k.frage)}</div><div class="unten">${k.nr}</div></div>
-      <div class="seite hinten">${kopfzeile.replace("%S", "Lösung")}<div class="text">${absaetze(k.antwort)}${bild}</div><div class="unten">${k.nr}</div></div>
+      <div class="seite vorne" style="background:${farbeVorne}">${vorne}</div>
+      <div class="seite hinten" style="background:${farbeHinten}">${hinten}</div>
     </div></div>
     <div class="hinweis" id="hinweis">Tippe auf die Karte, um sie umzudrehen</div>
-    <div class="antwort" id="antwort" style="display:none">
-      <button class="nein" id="nein">✕ Nicht gewusst</button><button class="ja" id="ja">✓ Gewusst</button>
-    </div></div>`;
+    <div class="antwort" id="antwort" style="display:none">${knoepfe}</div></div>`;
   const karte = document.getElementById("karte");
   karte.addEventListener("click", () => {
     karte.classList.toggle("umgedreht");
     document.getElementById("hinweis").style.display = "none";
     document.getElementById("antwort").style.display = "flex";
+    if (k.ueberraschung) alsGesehen(k);
   });
-  document.getElementById("ja").addEventListener("click", () => antworte(true));
-  document.getElementById("nein").addEventListener("click", () => antworte(false));
+  if (k.ueberraschung) {
+    document.getElementById("weiter").addEventListener("click", () => { alsGesehen(k); r.pos++; lernAnsicht(); });
+  } else {
+    document.getElementById("ja").addEventListener("click", () => antworte(true));
+    document.getElementById("nein").addEventListener("click", () => antworte(false));
+  }
 }
 
 function antworte(gewusst) {
@@ -180,18 +228,18 @@ function antworte(gewusst) {
 }
 
 function ergebnis() {
-  const r = lernrunde, f = r.falsch.length, prozent = Math.round((100 * r.richtig) / (r.richtig + f));
+  const r = lernrunde, f = r.falsch.length, prozent = Math.round((100 * r.richtig) / Math.max(1, r.richtig + f));
   inhalt.innerHTML = `<div class="ergebnis">
-    <div class="pokal">${prozent >= 80 ? "🏆" : "📈"}</div>
+    <div class="pokal">${prozent >= 80 ? "🏆" : "🍎"}</div>
     <h2>Runde geschafft!</h2>
     <div>${r.richtig} gewusst · ${f} nicht gewusst · ${prozent} %</div>
-    <div style="margin-top:16px">${stufenLeiste(r.bereich.karten)}</div>
+    <div style="margin-top:16px">${stufenLeiste(r.kategorie.karten)}</div>
     <div class="knoepfe">
       ${f ? `<button class="gross voll" id="wiederholen">Falsche wiederholen (${f})</button>` : ""}
       <button class="gross umriss" id="fertig">Fertig</button>
     </div></div>`;
   if (f) document.getElementById("wiederholen").addEventListener("click", () => {
-    lernrunde = { bereich: r.bereich, karten: mischen([...r.falsch]), pos: 0, richtig: 0, falsch: [] };
+    lernrunde = { kategorie: r.kategorie, karten: mischen([...r.falsch]), pos: 0, richtig: 0, falsch: [] };
     lernAnsicht();
   });
   document.getElementById("fertig").addEventListener("click", () => history.back());

@@ -1,0 +1,14 @@
+MatheApfel auf GitHub Pages aktualisieren
+
+1. Auf github.com dein Repository öffnen.
+2. "Add file" > "Upload files" wählen.
+3. Den ganzen Inhalt dieses Ordners hineinziehen: index.html, app.js, style.css,
+   karten.js, sw.js, manifest.webmanifest und die Ordner icons, skizzen und katex.
+   Gleichnamige Dateien werden dabei ersetzt.
+4. Unten "Commit changes" klicken. Nach 1 bis 2 Minuten ist die neue Version online.
+
+Den Ordner katex musst du nicht neu hochladen, er hat sich nicht geändert.
+Alte Dateien im Ordner skizzen dürfen bleiben, sie stören nicht.
+Wichtig: Der Lernstand fängt neu an, weil die Karten neu nummeriert sind.
+Das neue Apfel-Icon auf dem Handy erscheint erst, wenn du die App vom
+Homescreen löschst und neu über "Zum Home-Bildschirm" hinzufügst.
