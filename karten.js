@@ -642,7 +642,7 @@ const KATEGORIEN = [
     "nr": "Parabeln16",
     "quelle": null,
     "frage": "Wie stellt man die Gleichung einer Geraden durch zwei Punkte $P_1(x_1 \\mid y_1)$ und $P_2(x_2 \\mid y_2)$ auf?",
-    "antwort": "## Punkte einsetzen\n\nBeide Punkte in $y = mx + n$ einsetzen.\n\nMan bekommt ein Gleichungssystem mit den Unbekannten $m$ und $n$.\n\nDieses löst man, z. B. mit dem Subtraktionsverfahren.\n\n## Zwei-Punkte-Form\n\nDie beiden Punkte in die Zwei-Punkte-Form einsetzen:\n\n$$y = \\frac{y_2 - y_1}{x_2 - x_1} \\cdot (x - x_1) + y_1$$",
+    "antwort": "## Punkte einsetzen\n\nBeide Punkte in $y = mx + n$ einsetzen.\n\nMan bekommt ein Gleichungssystem\nmit den Unbekannten $m$ und $n$.\n\nDieses löst man, z. B. mit dem Subtraktionsverfahren.\n\n## Zwei-Punkte-Form\n\nDie beiden Punkte in die Zwei-Punkte-Form einsetzen:\n\n$$y = \\frac{y_2 - y_1}{x_2 - x_1} \\cdot (x - x_1) + y_1$$",
     "bild": null,
     "thema": "Geraden"
    },
@@ -704,7 +704,7 @@ const KATEGORIEN = [
     "id": "eed96eca442b",
     "nr": "Parabeln23",
     "quelle": 26,
-    "frage": "Mit welchen Verfahren kann man ein Gleichungssystem aus zwei Gleichungen mit zwei Unbekannten lösen?",
+    "frage": "Mit welchen Verfahren kann man ein Gleichungssystem\naus zwei Gleichungen mit zwei Unbekannten lösen?",
     "antwort": "Additionsverfahren, Subtraktionsverfahren, Gleichsetzungsverfahren und Einsetzungsverfahren.\n\nMeistens ist es egal, welches man nimmt. Am besten das, das am einfachsten aussieht.",
     "bild": null,
     "thema": "Gleichungssysteme"
@@ -849,7 +849,7 @@ const KATEGORIEN = [
     "nr": "Parabeln39",
     "quelle": 103,
     "frage": "Wie stellt man die Gleichung einer Normalparabel auf, wenn zwei Punkte bekannt sind?",
-    "antwort": "Beide Punkte in $y = x^2 + px + q$ (bzw. $y = -x^2 + px + q$) einsetzen.\n\nMan bekommt ein Gleichungssystem mit den Unbekannten $p$ und $q$.\n\nDieses löst man, z. B. mit dem Additionsverfahren.",
+    "antwort": "Beide Punkte in $y = x^2 + px + q$ (bzw. $y = -x^2 + px + q$) einsetzen.\n\nMan bekommt ein Gleichungssystem\nmit den Unbekannten $p$ und $q$.\n\nDieses löst man, z. B. mit dem Additionsverfahren.",
     "bild": "p_zwei_punkte.png",
     "thema": "Parabeln"
    },
@@ -1056,7 +1056,7 @@ const KATEGORIEN = [
     "nr": "Funktionen6",
     "quelle": 6,
     "frage": "Wie leitet man eine Summe ab (Summenregel)?",
-    "antwort": "Jeder Summand wird einzeln abgeleitet:\n\n$$f(x) = 3x^4 - x^2 + x \\;\\Rightarrow\\; f'(x) = 12x^3 - 2x + 1$$",
+    "antwort": "Jeder Summand wird einzeln abgeleitet:\n\n$$f(x) = 3x^4 - x^2 + x$$\n\n$$\\Rightarrow\\; f'(x) = 12x^3 - 2x + 1$$",
     "bild": null,
     "thema": "Ableitungsregeln"
    },
