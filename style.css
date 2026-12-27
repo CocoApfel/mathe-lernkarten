@@ -82,3 +82,8 @@ button.gross:disabled { opacity: .4; }
 .fuss { text-align: center; color: var(--grau); font-size: 12px; margin-top: 18px; }
 .seite .text .katex { font-size: 1.08em; }
 .zeile .katex { font-size: 1.02em; }
+
+/* Überschrift für mehrere Lösungswege auf einer Karte */
+.seite .text h4.abschnitt { margin: 14px 0 4px; padding-top: 10px; border-top: 2px solid rgba(0,0,0,.25);
+  font-size: 15px; font-weight: 700; letter-spacing: .02em; }
+.seite .text h4.abschnitt:first-child { border-top: none; padding-top: 0; }

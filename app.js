@@ -77,6 +77,7 @@ function absaetze(text) {
   return text.split("\n\n").map((p) => {
     p = p.trim();
     const m = p.match(/^\$\$([\s\S]+)\$\$$/);
+    if (p.startsWith("## ")) return `<h4 class="abschnitt">${inline(p.slice(3))}</h4>`;
     return m ? formel(m[1], true) : `<p>${inline(p)}</p>`;
   }).join("");
 }

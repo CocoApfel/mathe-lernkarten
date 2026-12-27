@@ -638,11 +638,11 @@ const KATEGORIEN = [
     "thema": "Geraden"
    },
    {
-    "id": "c073b11f3764",
+    "id": "a3d9f22425fb",
     "nr": "Parabeln16",
     "quelle": null,
-    "frage": "Wie lautet die Zwei-Punkte-Form einer Geraden durch $P_1(x_1 \\mid y_1)$ und $P_2(x_2 \\mid y_2)$?",
-    "antwort": "$$y = \\frac{y_2 - y_1}{x_2 - x_1} \\cdot (x - x_1) + y_1$$\n\nDer Bruch ist die Steigung $m$ der Geraden.",
+    "frage": "Wie stellt man die Gleichung einer Geraden durch zwei Punkte $P_1(x_1 \\mid y_1)$ und $P_2(x_2 \\mid y_2)$ auf?",
+    "antwort": "## Punkte einsetzen\n\nBeide Punkte in $y = mx + n$ einsetzen.\n\nMan bekommt ein Gleichungssystem mit den Unbekannten $m$ und $n$.\n\nDieses löst man, z. B. mit dem Subtraktionsverfahren.\n\n## Zwei-Punkte-Form\n\nDie beiden Punkte in die Zwei-Punkte-Form einsetzen:\n\n$$y = \\frac{y_2 - y_1}{x_2 - x_1} \\cdot (x - x_1) + y_1$$",
     "bild": null,
     "thema": "Geraden"
    },
@@ -687,7 +687,7 @@ const KATEGORIEN = [
     "nr": "Parabeln21",
     "quelle": 15,
     "frage": "Woran erkennt man, ob eine quadratische Gleichung keine, eine oder zwei Lösungen hat?",
-    "antwort": "An der Diskriminante. Das ist der Term unter der Wurzel in der abc-Formel: $D = b^2 - 4ac$.\n\n$D > 0$: zwei Lösungen\n\n$D = 0$: eine Lösung\n\n$D < 0$: keine Lösung",
+    "antwort": "An der Diskriminante $\\textcolor{#c62828}{D}$. Das ist der rote Term unter der Wurzel.\n\n$\\textcolor{#c62828}{D} > 0$: zwei Lösungen\n\n$\\textcolor{#c62828}{D} = 0$: eine Lösung\n\n$\\textcolor{#c62828}{D} < 0$: keine Lösung\n\n## abc-Formel für $ax^2 + bx + c = 0$\n\n$$x_{1,2} = \\frac{-b \\pm \\sqrt{\\color{#c62828}{b^2 - 4ac}}}{2a}$$\n\n## pq-Formel für $x^2 + px + q = 0$\n\n$$x_{1,2} = -\\frac{p}{2} \\pm \\sqrt{\\color{#c62828}{\\left(\\frac{p}{2}\\right)^2 - q}}$$",
     "bild": null,
     "thema": "Gleichungen"
    },
@@ -782,17 +782,26 @@ const KATEGORIEN = [
     "thema": "Parabeln"
    },
    {
-    "id": "6e1e2e294e59",
+    "id": "7a0eb7afae05",
     "nr": "Parabeln32",
     "quelle": 93,
-    "frage": "Wie berechnet man die Achsenschnittpunkte einer Parabel?",
-    "antwort": "Mit der x-Achse (Nullstellen): $y = 0$ setzen und die Gleichung lösen, meistens mit der abc-Formel. Es kann keine, eine oder zwei Lösungen geben.\n\nMit der y-Achse: $x = 0$ einsetzen. Man bekommt sofort den y-Wert.",
-    "bild": "p_achsenschnitt.png",
+    "frage": "Wie berechnet man die Schnittpunkte einer Parabel mit der x-Achse?",
+    "antwort": "Das sind die Nullstellen: $y = 0$ setzen und die Gleichung lösen, meistens mit der abc-Formel oder der pq-Formel.\n\nEs kann keine, eine oder zwei Lösungen geben.",
+    "bild": "p_achsenschnitt_x.png",
+    "thema": "Parabeln"
+   },
+   {
+    "id": "7a9d94909f57",
+    "nr": "Parabeln33",
+    "quelle": null,
+    "frage": "Wie berechnet man den Schnittpunkt einer Parabel mit der y-Achse?",
+    "antwort": "$x = 0$ einsetzen. Man bekommt sofort den y-Wert.\n\nBei $y = ax^2 + bx + c$ ist das der Punkt $(0 \\mid c)$.",
+    "bild": "p_achsenschnitt_y.png",
     "thema": "Parabeln"
    },
    {
     "id": "8ceaf5c2a4f6",
-    "nr": "Parabeln33",
+    "nr": "Parabeln34",
     "quelle": 95,
     "frage": "Wie wandelt man die Linearfaktorform in die Normalform um, und umgekehrt?",
     "antwort": "Linearfaktorform zu Normalform: Die Klammern in $y = a(x - x_1)(x - x_2)$ ausmultiplizieren.\n\nNormalform zu Linearfaktorform: Die Nullstellen $x_1$, $x_2$ von $y = ax^2 + bx + c$ berechnen und einsetzen.\n\nBei nur einer Nullstelle: $y = a(x - x_1)^2$. Ohne Nullstelle gibt es keine Linearfaktorform.",
@@ -801,7 +810,7 @@ const KATEGORIEN = [
    },
    {
     "id": "8bdb978e1134",
-    "nr": "Parabeln34",
+    "nr": "Parabeln35",
     "quelle": 97,
     "frage": "Wie wandelt man die Scheitelform in die Normalform um, und umgekehrt?",
     "antwort": "Scheitelform zu Normalform: Die Klammer in $y = a(x - d)^2 + e$ mit der binomischen Formel auflösen und zusammenfassen.\n\nNormalform zu Scheitelform: Zuerst den Scheitelpunkt berechnen, mit quadratischer Ergänzung oder mit der Formel $d = -\\frac{b}{2a}$ und $e = f(d)$. Dann $d$, $e$ und das $a$ aus der Normalform in die Scheitelform einsetzen.\n\nBeispiel:\n\n$$\\begin{aligned} y &= 2(x - 1)^2 + 3 \\\\ &= 2(x^2 - 2x + 1) + 3 \\\\ &= 2x^2 - 4x + 5 \\end{aligned}$$\n\nZurück: $d = -\\frac{-4}{2 \\cdot 2} = 1$ und $e = f(1) = 2 - 4 + 5 = 3$, also $y = 2(x - 1)^2 + 3$.",
@@ -810,7 +819,7 @@ const KATEGORIEN = [
    },
    {
     "id": "cf6358c9d84b",
-    "nr": "Parabeln35",
+    "nr": "Parabeln36",
     "quelle": 99,
     "frage": "Wie zeichnet man eine Normalparabel?",
     "antwort": "Scheitelpunkt berechnen und dort die Parabelschablone anlegen. Dabei auf die Öffnung achten (nach oben oder unten).\n\nMan kann auch eine Wertetabelle machen.",
@@ -819,7 +828,7 @@ const KATEGORIEN = [
    },
    {
     "id": "e71a8663a97e",
-    "nr": "Parabeln36",
+    "nr": "Parabeln37",
     "quelle": 100,
     "frage": "Wie zeichnet man eine allgemeine Parabel?",
     "antwort": "Man macht eine Wertetabelle, trägt die Punkte ins Koordinatensystem ein und verbindet sie zu einer glatten Kurve.",
@@ -828,7 +837,7 @@ const KATEGORIEN = [
    },
    {
     "id": "b02f7e7e9e4c",
-    "nr": "Parabeln37",
+    "nr": "Parabeln38",
     "quelle": 101,
     "frage": "Wie stellt man die Gleichung einer Normalparabel auf, wenn ihr Scheitelpunkt bekannt ist?",
     "antwort": "Man setzt den Scheitelpunkt in die Scheitelform ein:\n\nnach oben geöffnet: $y = (x - d)^2 + e$\n\nnach unten geöffnet: $y = -(x - d)^2 + e$\n\nWird die Normalform verlangt, löst man danach die Klammer auf.",
@@ -837,7 +846,7 @@ const KATEGORIEN = [
    },
    {
     "id": "12a88f2c6321",
-    "nr": "Parabeln38",
+    "nr": "Parabeln39",
     "quelle": 103,
     "frage": "Wie stellt man die Gleichung einer Normalparabel auf, wenn zwei Punkte bekannt sind?",
     "antwort": "Beide Punkte in $y = x^2 + px + q$ (bzw. $y = -x^2 + px + q$) einsetzen.\n\nMan bekommt ein Gleichungssystem mit den Unbekannten $p$ und $q$.\n\nDieses löst man, z. B. mit dem Additionsverfahren.",
@@ -846,7 +855,7 @@ const KATEGORIEN = [
    },
    {
     "id": "83ef2ea14392",
-    "nr": "Parabeln39",
+    "nr": "Parabeln40",
     "quelle": 105,
     "frage": "Wie stellt man die Gleichung einer allgemeinen Parabel auf, wenn der Scheitelpunkt und ein weiterer Punkt bekannt sind?",
     "antwort": "1. Den Scheitelpunkt in die Scheitelform $y = a(x - d)^2 + e$ einsetzen.\n\n2. Den anderen Punkt für $x$ und $y$ einsetzen und $a$ ausrechnen.\n\n3. Für die Normalform die Klammer auflösen.",
@@ -855,7 +864,7 @@ const KATEGORIEN = [
    },
    {
     "id": "cce056904985",
-    "nr": "Parabeln40",
+    "nr": "Parabeln41",
     "quelle": 107,
     "frage": "Wie bestimmt man die Schnittpunkte einer Parabel mit einer Geraden, und wie viele kann es geben?",
     "antwort": "Die beiden Funktionsterme gleichsetzen und die quadratische Gleichung lösen.\n\nEs gibt keinen, einen oder zwei Schnittpunkte. Bei genau einem Punkt berührt die Gerade die Parabel (Tangente).\n\nBeispiel: $f(x) = x^2$ und $g(x) = x + 2$\n\n$$x^2 = x + 2 \\;\\Rightarrow\\; x^2 - x - 2 = 0$$\n\nLösungen: $x_1 = -1$ und $x_2 = 2$\n\nSchnittpunkte: $S_1(-1 \\mid 1)$ und $S_2(2 \\mid 4)$",
@@ -864,7 +873,7 @@ const KATEGORIEN = [
    },
    {
     "id": "5b471214e520",
-    "nr": "Parabeln41",
+    "nr": "Parabeln42",
     "quelle": null,
     "frage": "Wie bestimmt man die Schnittpunkte zweier Parabeln, und wie viele kann es geben?",
     "antwort": "Die beiden Funktionsterme gleichsetzen und die Gleichung lösen.\n\nEntsteht eine quadratische Gleichung, gibt es keinen, einen oder zwei Schnittpunkte.\n\nFällt $x^2$ weg (gleiches $a$), entsteht eine lineare Gleichung. Dann gibt es meistens genau einen Schnittpunkt.\n\nBeispiel: $f(x) = x^2$ und $g(x) = -x^2 + 2$\n\n$$x^2 = -x^2 + 2 \\;\\Rightarrow\\; 2x^2 = 2 \\;\\Rightarrow\\; x^2 = 1$$\n\nLösungen: $x_1 = -1$ und $x_2 = 1$\n\nSchnittpunkte: $S_1(-1 \\mid 1)$ und $S_2(1 \\mid 1)$",
@@ -873,7 +882,7 @@ const KATEGORIEN = [
    },
    {
     "id": "7ac99643b063",
-    "nr": "Parabeln42",
+    "nr": "Parabeln43",
     "quelle": null,
     "frage": "Welche Eigenschaften hat die Normalparabel $f(x) = x^2$?",
     "antwort": "Scheitel $S(0 \\mid 0)$, das ist ihr tiefster Punkt.\n\nSie ist nach oben geöffnet und symmetrisch zur y-Achse.\n\nLinks vom Scheitel fällt sie, rechts steigt sie.\n\nWertemenge: alle $y \\geq 0$. Einzige Nullstelle: $x = 0$.",
@@ -881,17 +890,17 @@ const KATEGORIEN = [
     "thema": "Parabeln"
    },
    {
-    "id": "38f12d2e6a14",
-    "nr": "Parabeln43",
+    "id": "672d25005184",
+    "nr": "Parabeln44",
     "quelle": null,
-    "frage": "Wie zeichnet man eine Normalparabel vom Scheitel aus, ohne Wertetabelle?",
+    "frage": "Wie zeichnet man eine Normalparabel vom Scheitel aus, ohne Wertetabelle und ohne Schablone?",
     "antwort": "Vom Scheitel aus 1 zur Seite und 1 nach oben, 2 zur Seite und 4 nach oben, 3 zur Seite und 9 nach oben, jeweils nach links und rechts.",
     "bild": null,
     "thema": "Parabeln"
    },
    {
     "id": "30bbc0f29b63",
-    "nr": "Parabeln44",
+    "nr": "Parabeln45",
     "quelle": null,
     "frage": "Wann heißt eine Parabel $f(x) = ax^2 + bx + c$ Normalparabel?",
     "antwort": "Wenn $a = 1$ (nach oben geöffnet) oder $a = -1$ (nach unten geöffnet) ist, ganz egal, welche Werte $b$ und $c$ haben.",
@@ -900,7 +909,7 @@ const KATEGORIEN = [
    },
    {
     "id": "e78efdf30209",
-    "nr": "Parabeln45",
+    "nr": "Parabeln46",
     "quelle": null,
     "frage": "Wie entsteht der Graph von $f(x) = ax^2$ aus der Normalparabel?",
     "antwort": "$a > 1$: Streckung in y-Richtung, die Parabel wird schmaler.\n\n$0 < a < 1$: Stauchung in y-Richtung, die Parabel wird breiter.\n\n$a < 0$: zusätzlich Spiegelung an der x-Achse, die Parabel ist nach unten geöffnet.",
@@ -909,7 +918,7 @@ const KATEGORIEN = [
    },
    {
     "id": "342b1f6cfe4f",
-    "nr": "Parabeln46",
+    "nr": "Parabeln47",
     "quelle": null,
     "frage": "Wohin verschiebt $d$ die Parabel $f(x) = a(x - d)^2$?",
     "antwort": "Um $d$ Einheiten in x-Richtung: bei $d > 0$ nach rechts, bei $d < 0$ nach links.\n\nAchtung: $y = (x - 2)^2$ ist nach rechts verschoben, $y = (x + 2)^2$ nach links.",
@@ -918,7 +927,7 @@ const KATEGORIEN = [
    },
    {
     "id": "7bc88a9aab44",
-    "nr": "Parabeln47",
+    "nr": "Parabeln48",
     "quelle": null,
     "frage": "Was kann man an der Scheitelform $f(x) = a(x - d)^2 + e$ ablesen?",
     "antwort": "Den Scheitel $S(d \\mid e)$.\n\n$a$: Öffnung und Form\n\n$d$: Verschiebung in x-Richtung, $e$: Verschiebung in y-Richtung\n\nDie Symmetrieachse ist die senkrechte Gerade $x = d$.",
@@ -927,7 +936,7 @@ const KATEGORIEN = [
    },
    {
     "id": "aa17b98a6e54",
-    "nr": "Parabeln48",
+    "nr": "Parabeln49",
     "quelle": null,
     "frage": "Wie findet man den Scheitel, wenn man die beiden Nullstellen $x_1$ und $x_2$ kennt?",
     "antwort": "Wegen der Symmetrie liegt der Scheitel genau in der Mitte:\n\n$$d = \\frac{x_1 + x_2}{2}$$\n\nDen y-Wert bekommt man durch Einsetzen: $e = f(d)$.",
@@ -935,17 +944,17 @@ const KATEGORIEN = [
     "thema": "Parabeln"
    },
    {
-    "id": "283ca3149265",
-    "nr": "Parabeln49",
+    "id": "2759f9cdf3a5",
+    "nr": "Parabeln50",
     "quelle": null,
-    "frage": "Wie bringt man $f(x) = x^2 + bx + c$ mit der quadratischen Ergänzung in die Scheitelform? Beispiel: $x^2 + 2x - 8$",
-    "antwort": "Das Quadrat der Hälfte der Zahl vor $x$ addieren und wieder abziehen, dann die binomische Formel benutzen:\n\n$$x^2 + 2x + 1^2 - 1^2 - 8$$\n\n$$= (x + 1)^2 - 9$$\n\nScheitel: $S(-1 \\mid -9)$",
+    "frage": "Wie bringt man $f(x) = x^2 + bx + c$ in die Scheitelform?\n\nBeispiel: $f(x) = x^2 + 2x - 8$",
+    "antwort": "## 1. Quadratische Ergänzung\n\nDas Quadrat der Hälfte der Zahl vor $x$ addieren und wieder abziehen, dann die binomische Formel benutzen:\n\n$$x^2 + 2x + 1^2 - 1^2 - 8$$\n\n$$= (x + 1)^2 - 9$$\n\nScheitel: $S(-1 \\mid -9)$\n\n## 2. Einsetzen in die Scheitelpunktformel\n\nMit $a = 1$, $b = 2$ und $c = -8$:\n\n$$d = -\\frac{b}{2a} = -\\frac{2}{2} = -1$$\n\n$$e = f(-1) = 1 - 2 - 8 = -9$$\n\nScheitel: $S(-1 \\mid -9)$, also $f(x) = (x + 1)^2 - 9$",
     "bild": null,
     "thema": "Parabeln"
    },
    {
     "id": "8d679b6d030d",
-    "nr": "Parabeln50",
+    "nr": "Parabeln51",
     "quelle": null,
     "frage": "Wie bringt man $f(x) = ax^2 + bx + c$ in die Scheitelform, wenn $a \\neq 1$ ist? Beispiel: $2x^2 - 8x + 5$",
     "antwort": "Zuerst $a$ ausklammern, dann quadratisch ergänzen:\n\n$$2(x^2 - 4x) + 5 = 2\\big((x - 2)^2 - 4\\big) + 5$$\n\n$$= 2(x - 2)^2 - 3$$\n\nScheitel: $S(2 \\mid -3)$",
@@ -954,7 +963,7 @@ const KATEGORIEN = [
    },
    {
     "id": "94a1169083f5",
-    "nr": "Parabeln51",
+    "nr": "Parabeln52",
     "quelle": null,
     "frage": "Mit welchen Formeln berechnet man den Scheitel $S(d \\mid e)$ von $f(x) = ax^2 + bx + c$ direkt?",
     "antwort": "$$d = -\\frac{b}{2a}$$\n\n$$e = \\frac{4ac - b^2}{4a}$$\n\nDer Scheitelpunkt ist also:\n\n$$S\\left(-\\frac{b}{2a} \\;\\middle|\\; \\frac{4ac - b^2}{4a}\\right)$$\n\nFür die Normalparabel ($a = 1$): $d = -\\frac{b}{2}$ und $e = c - \\left(\\frac{b}{2}\\right)^2$",
@@ -963,7 +972,7 @@ const KATEGORIEN = [
    },
    {
     "id": "2d9fbea206c1",
-    "nr": "Parabeln52",
+    "nr": "Parabeln53",
     "quelle": null,
     "frage": "Wie viele Nullstellen hat eine nach oben geöffnete Parabel mit dem Scheitel $S(d \\mid e)$?",
     "antwort": "Das sieht man an $e$:\n\n$e < 0$: zwei Nullstellen\n\n$e = 0$: eine Nullstelle (der Scheitel liegt auf der x-Achse)\n\n$e > 0$: keine Nullstelle",
@@ -972,7 +981,7 @@ const KATEGORIEN = [
    },
    {
     "id": "47766095966b",
-    "nr": "Parabeln53",
+    "nr": "Parabeln54",
     "quelle": null,
     "frage": "Wo steigt und wo fällt die Parabel $f(x) = a(x - d)^2 + e$ mit $a > 0$?",
     "antwort": "Für $x \\leq d$ fällt sie, für $x \\geq d$ steigt sie. Bei $a < 0$ ist es umgekehrt.",
@@ -981,7 +990,7 @@ const KATEGORIEN = [
    },
    {
     "id": "6120b6f7c978",
-    "nr": "Parabeln54",
+    "nr": "Parabeln55",
     "quelle": null,
     "frage": "Wo schneidet die Parabel $f(x) = ax^2 + bx + c$ die y-Achse?",
     "antwort": "Man kann es direkt ablesen:\n\n$$P(0 \\mid c)$$",
