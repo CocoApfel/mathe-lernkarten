@@ -17,10 +17,10 @@ const KATEGORIEN = [
     "thema": "Algebra"
    },
    {
-    "id": "26e014aef119",
+    "id": "2e8c8b078290",
     "nr": "Grundlagen2",
     "quelle": 13,
-    "frage": "Wie löst man eine quadratische Gleichung $ax^2 + bx + c = 0$ (mit $a \\neq 0$)?",
+    "frage": "Wie löst man eine quadratische Gleichung?\n\n$$ax^2 + bx + c = 0 \\quad (a \\neq 0)$$",
     "antwort": "Mit der abc-Formel (Mitternachtsformel):\n\n$$x_{1,2} = \\frac{-b \\pm \\sqrt{b^2 - 4ac}}{2a}$$",
     "bild": null,
     "thema": "Algebra"
@@ -602,17 +602,8 @@ const KATEGORIEN = [
     "thema": "Geraden"
    },
    {
-    "id": "e3a1aa9fd9b6",
-    "nr": "Parabeln12",
-    "quelle": 38,
-    "frage": "Beispielaufgabe: Wie groß ist der Abstand von $A(-5 \\mid 6)$ und $B(7 \\mid 1)$?",
-    "antwort": "$$d(A, B) = \\sqrt{(-5 - 7)^2 + (6 - 1)^2}$$\n\n$$= \\sqrt{144 + 25} = \\sqrt{169} = 13$$",
-    "bild": null,
-    "thema": "Geraden"
-   },
-   {
     "id": "845748f7fbdb",
-    "nr": "Parabeln13",
+    "nr": "Parabeln12",
     "quelle": 65,
     "frage": "Wie zeichnet man eine Gerade $y = mx + b$ in ein Koordinatensystem?",
     "antwort": "$m$ ist die Steigung, $b$ ist der y-Achsenabschnitt.\n\n1. Den Punkt $(0 \\mid b)$ auf der y-Achse markieren.\n\n2. Von dort das Steigungsdreieck zeichnen: 1 nach rechts und $m$ nach oben (bei negativem $m$ nach unten).\n\n3. Die beiden Punkte verbinden.",
@@ -621,7 +612,7 @@ const KATEGORIEN = [
    },
    {
     "id": "864bae7a4b3f",
-    "nr": "Parabeln14",
+    "nr": "Parabeln13",
     "quelle": null,
     "frage": "Was bedeuten $m$ und $n$ in der Geradengleichung $g(x) = mx + n$?",
     "antwort": "$m$: Steigung (bei $m < 0$ fällt die Gerade)\n\n$n$: y-Achsenabschnitt. Die Gerade schneidet die y-Achse in $(0 \\mid n)$.",
@@ -630,7 +621,7 @@ const KATEGORIEN = [
    },
    {
     "id": "635e942bdd81",
-    "nr": "Parabeln15",
+    "nr": "Parabeln14",
     "quelle": null,
     "frage": "Wie bestimmt man den Schnittpunkt zweier Geraden $g$ und $h$?",
     "antwort": "Die Funktionsterme gleichsetzen: $m_1 x + n_1 = m_2 x + n_2$\n\nNach $x$ auflösen, dann den y-Wert durch Einsetzen berechnen.\n\nHaben die Geraden dieselbe Steigung, gibt es keinen Schnittpunkt (parallel) oder unendlich viele (identisch).",
@@ -639,7 +630,7 @@ const KATEGORIEN = [
    },
    {
     "id": "91f567d00605",
-    "nr": "Parabeln16",
+    "nr": "Parabeln15",
     "quelle": null,
     "frage": "Wie berechnet man die Nullstelle einer Geraden $y = mx + n$?",
     "antwort": "$y = 0$ setzen und nach $x$ auflösen:\n\n$$x = -\\frac{n}{m} \\quad (m \\neq 0)$$",
@@ -648,7 +639,7 @@ const KATEGORIEN = [
    },
    {
     "id": "c073b11f3764",
-    "nr": "Parabeln17",
+    "nr": "Parabeln16",
     "quelle": null,
     "frage": "Wie lautet die Zwei-Punkte-Form einer Geraden durch $P_1(x_1 \\mid y_1)$ und $P_2(x_2 \\mid y_2)$?",
     "antwort": "$$y = \\frac{y_2 - y_1}{x_2 - x_1} \\cdot (x - x_1) + y_1$$\n\nDer Bruch ist die Steigung $m$ der Geraden.",
@@ -656,17 +647,8 @@ const KATEGORIEN = [
     "thema": "Geraden"
    },
    {
-    "id": "e78a3b1d3c9a",
-    "nr": "Parabeln18",
-    "quelle": null,
-    "frage": "Wie lautet die Achsenabschnittsform einer Geraden?",
-    "antwort": "$$\\frac{x}{a} + \\frac{y}{b} = 1$$\n\nDie Gerade schneidet die x-Achse bei $a$ und die y-Achse bei $b$.",
-    "bild": null,
-    "thema": "Geraden"
-   },
-   {
     "id": "1c6068746535",
-    "nr": "Parabeln19",
+    "nr": "Parabeln17",
     "quelle": null,
     "frage": "Welche Gleichungen haben die x-Achse und die y-Achse?",
     "antwort": "x-Achse: $y = 0$\n\ny-Achse: $x = 0$",
@@ -675,7 +657,7 @@ const KATEGORIEN = [
    },
    {
     "id": "ee7ff4314a6e",
-    "nr": "Parabeln20",
+    "nr": "Parabeln18",
     "quelle": null,
     "frage": "Wie berechnet man den Schnittwinkel zweier Geraden mit den Steigungen $m_1$ und $m_2$?",
     "antwort": "$$\\tan\\alpha = \\left|\\frac{m_2 - m_1}{1 + m_1 \\cdot m_2}\\right|$$\n\nDen Winkel einer Geraden mit der x-Achse bekommt man aus $\\tan\\alpha = m$.",
@@ -684,7 +666,7 @@ const KATEGORIEN = [
    },
    {
     "id": "d8e1fe6e270d",
-    "nr": "Parabeln21",
+    "nr": "Parabeln19",
     "quelle": null,
     "frage": "Was ist eine Funktion?",
     "antwort": "Eine Funktion ordnet jedem x-Wert genau einen y-Wert zu.\n\n$f(x)$ (gelesen „f von x“) ist der Funktionswert an der Stelle $x$. Beispiel: Für $f(x) = x^2$ ist $f(3) = 9$, also liegt $P(3 \\mid 9)$ auf dem Graphen.",
@@ -693,7 +675,7 @@ const KATEGORIEN = [
    },
    {
     "id": "7c7afe508b8f",
-    "nr": "Parabeln22",
+    "nr": "Parabeln20",
     "quelle": 13,
     "frage": "Wie geht man vor, um eine quadratische Gleichung zu lösen?",
     "antwort": "1. Falls Klammern da sind, alle Klammern auflösen.\n\n2. Zusammenfassen, was geht.\n\n3. Alles auf eine Seite bringen, sodass auf der anderen Seite $0$ steht.\n\n4. Die abc-Formel oder die pq-Formel anwenden.",
@@ -702,7 +684,7 @@ const KATEGORIEN = [
    },
    {
     "id": "a55764325b23",
-    "nr": "Parabeln23",
+    "nr": "Parabeln21",
     "quelle": 15,
     "frage": "Woran erkennt man, ob eine quadratische Gleichung keine, eine oder zwei Lösungen hat?",
     "antwort": "An der Diskriminante. Das ist der Term unter der Wurzel in der abc-Formel: $D = b^2 - 4ac$.\n\n$D > 0$: zwei Lösungen\n\n$D = 0$: eine Lösung\n\n$D < 0$: keine Lösung",
@@ -711,7 +693,7 @@ const KATEGORIEN = [
    },
    {
     "id": "8967230694b2",
-    "nr": "Parabeln24",
+    "nr": "Parabeln22",
     "quelle": 19,
     "frage": "Was sagt der Satz vom Nullprodukt?",
     "antwort": "Ein Produkt ist genau dann null, wenn mindestens ein Faktor null ist. Man darf also jeden Faktor einzeln null setzen.\n\nBeispiel:\n\n$$x \\cdot (x + 4) \\cdot (x - 2) \\cdot (x + 1) = 0$$\n\n$$x_1 = 0, \\; x_2 = -4, \\; x_3 = 2, \\; x_4 = -1$$",
@@ -720,7 +702,7 @@ const KATEGORIEN = [
    },
    {
     "id": "eed96eca442b",
-    "nr": "Parabeln25",
+    "nr": "Parabeln23",
     "quelle": 26,
     "frage": "Mit welchen Verfahren kann man ein Gleichungssystem aus zwei Gleichungen mit zwei Unbekannten lösen?",
     "antwort": "Additionsverfahren, Subtraktionsverfahren, Gleichsetzungsverfahren und Einsetzungsverfahren.\n\nMeistens ist es egal, welches man nimmt. Am besten das, das am einfachsten aussieht.",
@@ -728,44 +710,44 @@ const KATEGORIEN = [
     "thema": "Gleichungssysteme"
    },
    {
-    "id": "7ebaf87290d2",
-    "nr": "Parabeln26",
+    "id": "caada28f2fa2",
+    "nr": "Parabeln24",
     "quelle": 27,
-    "frage": "Wie funktioniert das Additionsverfahren (2 Gleichungen, 2 Unbekannte)?",
+    "frage": "Wie funktioniert das Additionsverfahren?\n\n(2 Gleichungen, 2 Unbekannte)",
     "antwort": "1. Falls nötig, die Gleichungen ordnen: Nenner und Klammern beseitigen, $x$ unter $x$ und $y$ unter $y$ schreiben.\n\n2. Eine oder beide Gleichungen so multiplizieren, dass vor $x$ (oder vor $y$) dieselbe Zahl mit verschiedenem Vorzeichen steht, z. B. $6x$ und $-6x$.\n\n3. Beide Gleichungen addieren. Dabei fällt $x$ weg.\n\nBeispiel:\n\n$$\\begin{aligned} \\text{I: } & x + y = 5 \\\\ \\text{II: } & x - y = 1 \\end{aligned}$$\n\nI + II: $2x = 6$, also $x = 3$.\n\nIn I einsetzen: $3 + y = 5$, also $y = 2$.",
     "bild": null,
     "thema": "Gleichungssysteme"
    },
    {
-    "id": "914464169f02",
-    "nr": "Parabeln27",
+    "id": "96934fe7e3b4",
+    "nr": "Parabeln25",
     "quelle": 29,
-    "frage": "Wie funktioniert das Subtraktionsverfahren (2 Gleichungen, 2 Unbekannte)?",
+    "frage": "Wie funktioniert das Subtraktionsverfahren?\n\n(2 Gleichungen, 2 Unbekannte)",
     "antwort": "1. Falls nötig, die Gleichungen ordnen: Nenner und Klammern beseitigen, $x$ unter $x$ und $y$ unter $y$ schreiben.\n\n2. Eine oder beide Gleichungen so multiplizieren, dass vor $x$ (oder vor $y$) in beiden dieselbe Zahl steht.\n\n3. Die Gleichungen voneinander abziehen. Dabei fällt $x$ weg.\n\nBeispiel:\n\n$$\\begin{aligned} \\text{I: } & 2x + y = 7 \\\\ \\text{II: } & x + y = 4 \\end{aligned}$$\n\nI − II: $x = 3$\n\nIn II einsetzen: $3 + y = 4$, also $y = 1$.",
     "bild": null,
     "thema": "Gleichungssysteme"
    },
    {
-    "id": "09d0703aea27",
-    "nr": "Parabeln28",
+    "id": "e34eabd02e3f",
+    "nr": "Parabeln26",
     "quelle": 31,
-    "frage": "Wie funktioniert das Gleichsetzungsverfahren (2 Gleichungen, 2 Unbekannte)?",
+    "frage": "Wie funktioniert das Gleichsetzungsverfahren?\n\n(2 Gleichungen, 2 Unbekannte)",
     "antwort": "1. Falls nötig, Nenner und Klammern beseitigen.\n\n2. Beide Gleichungen nach $y$ auflösen und dann gleichsetzen.\n\n3. In der neuen Gleichung kommt nur noch $x$ vor. Nach $x$ auflösen.\n\nBeispiel:\n\n$$\\begin{aligned} \\text{I: } & y = 2x - 1 \\\\ \\text{II: } & y = x + 2 \\end{aligned}$$\n\nGleichsetzen: $2x - 1 = x + 2$, also $x = 3$.\n\nIn II einsetzen: $y = 3 + 2 = 5$.",
     "bild": null,
     "thema": "Gleichungssysteme"
    },
    {
-    "id": "75c1748a56f1",
-    "nr": "Parabeln29",
+    "id": "8f7b43ae5e4c",
+    "nr": "Parabeln27",
     "quelle": 33,
-    "frage": "Wie funktioniert das Einsetzungsverfahren (2 Gleichungen, 2 Unbekannte)?",
+    "frage": "Wie funktioniert das Einsetzungsverfahren?\n\n(2 Gleichungen, 2 Unbekannte)",
     "antwort": "1. Falls nötig, Nenner und Klammern beseitigen.\n\n2. Eine Gleichung nach $x$ (oder $y$) auflösen und in die andere Gleichung einsetzen.\n\n3. In der neuen Gleichung gibt es nur noch eine Unbekannte. Nach ihr auflösen.\n\nBeispiel:\n\n$$\\begin{aligned} \\text{I: } & y = 2x \\\\ \\text{II: } & x + y = 9 \\end{aligned}$$\n\nI in II einsetzen: $x + 2x = 9$, also $3x = 9$ und $x = 3$.\n\nIn I einsetzen: $y = 2 \\cdot 3 = 6$.",
     "bild": null,
     "thema": "Gleichungssysteme"
    },
    {
     "id": "bdb356ef44f5",
-    "nr": "Parabeln30",
+    "nr": "Parabeln28",
     "quelle": 88,
     "frage": "Wie sehen die Funktionen $y = x^2$ und $y = -x^2$ aus, und wie heißen sie?",
     "antwort": "Das sind die beiden Normalparabeln mit dem Scheitel im Ursprung.\n\n$y = x^2$ ist nach oben geöffnet.\n\n$y = -x^2$ ist nach unten geöffnet.",
@@ -774,7 +756,7 @@ const KATEGORIEN = [
    },
    {
     "id": "8436072964df",
-    "nr": "Parabeln31",
+    "nr": "Parabeln29",
     "quelle": 89,
     "frage": "Was weiß man über eine Parabel der Form $y = ax^2 + c$?",
     "antwort": "Sie ist symmetrisch zur y-Achse.\n\nIhr Scheitel liegt auf der y-Achse:\n\n$$S(0 \\mid c)$$",
@@ -783,7 +765,7 @@ const KATEGORIEN = [
    },
    {
     "id": "a5bb05ef82d6",
-    "nr": "Parabeln32",
+    "nr": "Parabeln30",
     "quelle": 90,
     "frage": "Woran erkennt man bei $y = ax^2 + bx + c$, ob die Parabel nach oben oder unten geöffnet ist und ob sie breiter oder schmaler ist?",
     "antwort": "Alles hängt an der Zahl $a$ vor $x^2$:\n\n$a > 0$: nach oben geöffnet. $a < 0$: nach unten geöffnet.\n\n$-1 < a < 1$: breiter als die Normalparabel.\n\n$a < -1$ oder $a > 1$: schmaler als die Normalparabel.",
@@ -792,16 +774,16 @@ const KATEGORIEN = [
    },
    {
     "id": "00287529d3b5",
-    "nr": "Parabeln33",
+    "nr": "Parabeln31",
     "quelle": 91,
     "frage": "Welche drei Formen kann eine Parabelgleichung haben?",
-    "antwort": "Normalform: $y = ax^2 + bx + c$\n\nScheitelform: $y = a(x - d)^2 + e$. Man sieht den Scheitel $S(d \\mid e)$ direkt.\n\nLinearfaktorform: $y = a(x - x_1)(x - x_2)$. Man sieht die Nullstellen $x_1$ und $x_2$ direkt.",
+    "antwort": "**Normalform:** $y = ax^2 + bx + c$\n\n**Scheitelform:** $y = a(x - d)^2 + e$\n\nMan sieht den Scheitel $S(d \\mid e)$ direkt.\n\n**Linearfaktorform:** $y = a(x - x_1)(x - x_2)$\n\nMan sieht die Nullstellen $x_1$ und $x_2$ direkt.",
     "bild": null,
     "thema": "Parabeln"
    },
    {
     "id": "6e1e2e294e59",
-    "nr": "Parabeln34",
+    "nr": "Parabeln32",
     "quelle": 93,
     "frage": "Wie berechnet man die Achsenschnittpunkte einer Parabel?",
     "antwort": "Mit der x-Achse (Nullstellen): $y = 0$ setzen und die Gleichung lösen, meistens mit der abc-Formel. Es kann keine, eine oder zwei Lösungen geben.\n\nMit der y-Achse: $x = 0$ einsetzen. Man bekommt sofort den y-Wert.",
@@ -810,7 +792,7 @@ const KATEGORIEN = [
    },
    {
     "id": "8ceaf5c2a4f6",
-    "nr": "Parabeln35",
+    "nr": "Parabeln33",
     "quelle": 95,
     "frage": "Wie wandelt man die Linearfaktorform in die Normalform um, und umgekehrt?",
     "antwort": "Linearfaktorform zu Normalform: Die Klammern in $y = a(x - x_1)(x - x_2)$ ausmultiplizieren.\n\nNormalform zu Linearfaktorform: Die Nullstellen $x_1$, $x_2$ von $y = ax^2 + bx + c$ berechnen und einsetzen.\n\nBei nur einer Nullstelle: $y = a(x - x_1)^2$. Ohne Nullstelle gibt es keine Linearfaktorform.",
@@ -819,7 +801,7 @@ const KATEGORIEN = [
    },
    {
     "id": "8bdb978e1134",
-    "nr": "Parabeln36",
+    "nr": "Parabeln34",
     "quelle": 97,
     "frage": "Wie wandelt man die Scheitelform in die Normalform um, und umgekehrt?",
     "antwort": "Scheitelform zu Normalform: Die Klammer in $y = a(x - d)^2 + e$ mit der binomischen Formel auflösen und zusammenfassen.\n\nNormalform zu Scheitelform: Zuerst den Scheitelpunkt berechnen, mit quadratischer Ergänzung oder mit der Formel $d = -\\frac{b}{2a}$ und $e = f(d)$. Dann $d$, $e$ und das $a$ aus der Normalform in die Scheitelform einsetzen.\n\nBeispiel:\n\n$$\\begin{aligned} y &= 2(x - 1)^2 + 3 \\\\ &= 2(x^2 - 2x + 1) + 3 \\\\ &= 2x^2 - 4x + 5 \\end{aligned}$$\n\nZurück: $d = -\\frac{-4}{2 \\cdot 2} = 1$ und $e = f(1) = 2 - 4 + 5 = 3$, also $y = 2(x - 1)^2 + 3$.",
@@ -828,7 +810,7 @@ const KATEGORIEN = [
    },
    {
     "id": "cf6358c9d84b",
-    "nr": "Parabeln37",
+    "nr": "Parabeln35",
     "quelle": 99,
     "frage": "Wie zeichnet man eine Normalparabel?",
     "antwort": "Scheitelpunkt berechnen und dort die Parabelschablone anlegen. Dabei auf die Öffnung achten (nach oben oder unten).\n\nMan kann auch eine Wertetabelle machen.",
@@ -837,7 +819,7 @@ const KATEGORIEN = [
    },
    {
     "id": "e71a8663a97e",
-    "nr": "Parabeln38",
+    "nr": "Parabeln36",
     "quelle": 100,
     "frage": "Wie zeichnet man eine allgemeine Parabel?",
     "antwort": "Man macht eine Wertetabelle, trägt die Punkte ins Koordinatensystem ein und verbindet sie zu einer glatten Kurve.",
@@ -846,7 +828,7 @@ const KATEGORIEN = [
    },
    {
     "id": "b02f7e7e9e4c",
-    "nr": "Parabeln39",
+    "nr": "Parabeln37",
     "quelle": 101,
     "frage": "Wie stellt man die Gleichung einer Normalparabel auf, wenn ihr Scheitelpunkt bekannt ist?",
     "antwort": "Man setzt den Scheitelpunkt in die Scheitelform ein:\n\nnach oben geöffnet: $y = (x - d)^2 + e$\n\nnach unten geöffnet: $y = -(x - d)^2 + e$\n\nWird die Normalform verlangt, löst man danach die Klammer auf.",
@@ -855,16 +837,16 @@ const KATEGORIEN = [
    },
    {
     "id": "12a88f2c6321",
-    "nr": "Parabeln40",
+    "nr": "Parabeln38",
     "quelle": 103,
     "frage": "Wie stellt man die Gleichung einer Normalparabel auf, wenn zwei Punkte bekannt sind?",
-    "antwort": "Beide Punkte in $y = x^2 + px + q$ (bzw. $y = -x^2 + px + q$) einsetzen.\n\nMan bekommt ein Gleichungssystem mit den Unbekannten $p$ und $q$. Dieses löst man, z. B. mit dem Additionsverfahren.",
+    "antwort": "Beide Punkte in $y = x^2 + px + q$ (bzw. $y = -x^2 + px + q$) einsetzen.\n\nMan bekommt ein Gleichungssystem mit den Unbekannten $p$ und $q$.\n\nDieses löst man, z. B. mit dem Additionsverfahren.",
     "bild": "p_zwei_punkte.png",
     "thema": "Parabeln"
    },
    {
     "id": "83ef2ea14392",
-    "nr": "Parabeln41",
+    "nr": "Parabeln39",
     "quelle": 105,
     "frage": "Wie stellt man die Gleichung einer allgemeinen Parabel auf, wenn der Scheitelpunkt und ein weiterer Punkt bekannt sind?",
     "antwort": "1. Den Scheitelpunkt in die Scheitelform $y = a(x - d)^2 + e$ einsetzen.\n\n2. Den anderen Punkt für $x$ und $y$ einsetzen und $a$ ausrechnen.\n\n3. Für die Normalform die Klammer auflösen.",
@@ -872,17 +854,26 @@ const KATEGORIEN = [
     "thema": "Parabeln"
    },
    {
-    "id": "fdf707c0b563",
-    "nr": "Parabeln42",
+    "id": "cce056904985",
+    "nr": "Parabeln40",
     "quelle": 107,
-    "frage": "Wie bestimmt man die Schnittpunkte zweier Parabeln oder einer Parabel mit einer Geraden, und wie viele kann es geben?",
-    "antwort": "Immer die beiden Funktionsterme gleichsetzen und die Gleichung lösen.\n\nEntsteht eine quadratische Gleichung, gibt es keinen, einen oder zwei Schnittpunkte.\n\nEntsteht nur eine lineare Gleichung (kein $x^2$ mehr), gibt es normalerweise genau einen Schnittpunkt.\n\nBeispiel: $f(x) = x^2$ und $g(x) = x + 2$\n\n$$x^2 = x + 2 \\;\\Rightarrow\\; x^2 - x - 2 = 0$$\n\nLösungen: $x_1 = -1$ und $x_2 = 2$\n\nSchnittpunkte: $S_1(-1 \\mid 1)$ und $S_2(2 \\mid 4)$",
+    "frage": "Wie bestimmt man die Schnittpunkte einer Parabel mit einer Geraden, und wie viele kann es geben?",
+    "antwort": "Die beiden Funktionsterme gleichsetzen und die quadratische Gleichung lösen.\n\nEs gibt keinen, einen oder zwei Schnittpunkte. Bei genau einem Punkt berührt die Gerade die Parabel (Tangente).\n\nBeispiel: $f(x) = x^2$ und $g(x) = x + 2$\n\n$$x^2 = x + 2 \\;\\Rightarrow\\; x^2 - x - 2 = 0$$\n\nLösungen: $x_1 = -1$ und $x_2 = 2$\n\nSchnittpunkte: $S_1(-1 \\mid 1)$ und $S_2(2 \\mid 4)$",
     "bild": "p_schnitt_parabel_gerade.png",
     "thema": "Parabeln"
    },
    {
+    "id": "5b471214e520",
+    "nr": "Parabeln41",
+    "quelle": null,
+    "frage": "Wie bestimmt man die Schnittpunkte zweier Parabeln, und wie viele kann es geben?",
+    "antwort": "Die beiden Funktionsterme gleichsetzen und die Gleichung lösen.\n\nEntsteht eine quadratische Gleichung, gibt es keinen, einen oder zwei Schnittpunkte.\n\nFällt $x^2$ weg (gleiches $a$), entsteht eine lineare Gleichung. Dann gibt es meistens genau einen Schnittpunkt.\n\nBeispiel: $f(x) = x^2$ und $g(x) = -x^2 + 2$\n\n$$x^2 = -x^2 + 2 \\;\\Rightarrow\\; 2x^2 = 2 \\;\\Rightarrow\\; x^2 = 1$$\n\nLösungen: $x_1 = -1$ und $x_2 = 1$\n\nSchnittpunkte: $S_1(-1 \\mid 1)$ und $S_2(1 \\mid 1)$",
+    "bild": "p_schnitt_parabeln.png",
+    "thema": "Parabeln"
+   },
+   {
     "id": "7ac99643b063",
-    "nr": "Parabeln43",
+    "nr": "Parabeln42",
     "quelle": null,
     "frage": "Welche Eigenschaften hat die Normalparabel $f(x) = x^2$?",
     "antwort": "Scheitel $S(0 \\mid 0)$, das ist ihr tiefster Punkt.\n\nSie ist nach oben geöffnet und symmetrisch zur y-Achse.\n\nLinks vom Scheitel fällt sie, rechts steigt sie.\n\nWertemenge: alle $y \\geq 0$. Einzige Nullstelle: $x = 0$.",
@@ -891,7 +882,7 @@ const KATEGORIEN = [
    },
    {
     "id": "38f12d2e6a14",
-    "nr": "Parabeln44",
+    "nr": "Parabeln43",
     "quelle": null,
     "frage": "Wie zeichnet man eine Normalparabel vom Scheitel aus, ohne Wertetabelle?",
     "antwort": "Vom Scheitel aus 1 zur Seite und 1 nach oben, 2 zur Seite und 4 nach oben, 3 zur Seite und 9 nach oben, jeweils nach links und rechts.",
@@ -900,7 +891,7 @@ const KATEGORIEN = [
    },
    {
     "id": "30bbc0f29b63",
-    "nr": "Parabeln45",
+    "nr": "Parabeln44",
     "quelle": null,
     "frage": "Wann heißt eine Parabel $f(x) = ax^2 + bx + c$ Normalparabel?",
     "antwort": "Wenn $a = 1$ (nach oben geöffnet) oder $a = -1$ (nach unten geöffnet) ist, ganz egal, welche Werte $b$ und $c$ haben.",
@@ -909,7 +900,7 @@ const KATEGORIEN = [
    },
    {
     "id": "e78efdf30209",
-    "nr": "Parabeln46",
+    "nr": "Parabeln45",
     "quelle": null,
     "frage": "Wie entsteht der Graph von $f(x) = ax^2$ aus der Normalparabel?",
     "antwort": "$a > 1$: Streckung in y-Richtung, die Parabel wird schmaler.\n\n$0 < a < 1$: Stauchung in y-Richtung, die Parabel wird breiter.\n\n$a < 0$: zusätzlich Spiegelung an der x-Achse, die Parabel ist nach unten geöffnet.",
@@ -918,7 +909,7 @@ const KATEGORIEN = [
    },
    {
     "id": "342b1f6cfe4f",
-    "nr": "Parabeln47",
+    "nr": "Parabeln46",
     "quelle": null,
     "frage": "Wohin verschiebt $d$ die Parabel $f(x) = a(x - d)^2$?",
     "antwort": "Um $d$ Einheiten in x-Richtung: bei $d > 0$ nach rechts, bei $d < 0$ nach links.\n\nAchtung: $y = (x - 2)^2$ ist nach rechts verschoben, $y = (x + 2)^2$ nach links.",
@@ -927,7 +918,7 @@ const KATEGORIEN = [
    },
    {
     "id": "7bc88a9aab44",
-    "nr": "Parabeln48",
+    "nr": "Parabeln47",
     "quelle": null,
     "frage": "Was kann man an der Scheitelform $f(x) = a(x - d)^2 + e$ ablesen?",
     "antwort": "Den Scheitel $S(d \\mid e)$.\n\n$a$: Öffnung und Form\n\n$d$: Verschiebung in x-Richtung, $e$: Verschiebung in y-Richtung\n\nDie Symmetrieachse ist die senkrechte Gerade $x = d$.",
@@ -936,7 +927,7 @@ const KATEGORIEN = [
    },
    {
     "id": "aa17b98a6e54",
-    "nr": "Parabeln49",
+    "nr": "Parabeln48",
     "quelle": null,
     "frage": "Wie findet man den Scheitel, wenn man die beiden Nullstellen $x_1$ und $x_2$ kennt?",
     "antwort": "Wegen der Symmetrie liegt der Scheitel genau in der Mitte:\n\n$$d = \\frac{x_1 + x_2}{2}$$\n\nDen y-Wert bekommt man durch Einsetzen: $e = f(d)$.",
@@ -945,7 +936,7 @@ const KATEGORIEN = [
    },
    {
     "id": "283ca3149265",
-    "nr": "Parabeln50",
+    "nr": "Parabeln49",
     "quelle": null,
     "frage": "Wie bringt man $f(x) = x^2 + bx + c$ mit der quadratischen Ergänzung in die Scheitelform? Beispiel: $x^2 + 2x - 8$",
     "antwort": "Das Quadrat der Hälfte der Zahl vor $x$ addieren und wieder abziehen, dann die binomische Formel benutzen:\n\n$$x^2 + 2x + 1^2 - 1^2 - 8$$\n\n$$= (x + 1)^2 - 9$$\n\nScheitel: $S(-1 \\mid -9)$",
@@ -954,7 +945,7 @@ const KATEGORIEN = [
    },
    {
     "id": "8d679b6d030d",
-    "nr": "Parabeln51",
+    "nr": "Parabeln50",
     "quelle": null,
     "frage": "Wie bringt man $f(x) = ax^2 + bx + c$ in die Scheitelform, wenn $a \\neq 1$ ist? Beispiel: $2x^2 - 8x + 5$",
     "antwort": "Zuerst $a$ ausklammern, dann quadratisch ergänzen:\n\n$$2(x^2 - 4x) + 5 = 2\\big((x - 2)^2 - 4\\big) + 5$$\n\n$$= 2(x - 2)^2 - 3$$\n\nScheitel: $S(2 \\mid -3)$",
@@ -963,7 +954,7 @@ const KATEGORIEN = [
    },
    {
     "id": "94a1169083f5",
-    "nr": "Parabeln52",
+    "nr": "Parabeln51",
     "quelle": null,
     "frage": "Mit welchen Formeln berechnet man den Scheitel $S(d \\mid e)$ von $f(x) = ax^2 + bx + c$ direkt?",
     "antwort": "$$d = -\\frac{b}{2a}$$\n\n$$e = \\frac{4ac - b^2}{4a}$$\n\nDer Scheitelpunkt ist also:\n\n$$S\\left(-\\frac{b}{2a} \\;\\middle|\\; \\frac{4ac - b^2}{4a}\\right)$$\n\nFür die Normalparabel ($a = 1$): $d = -\\frac{b}{2}$ und $e = c - \\left(\\frac{b}{2}\\right)^2$",
@@ -972,7 +963,7 @@ const KATEGORIEN = [
    },
    {
     "id": "2d9fbea206c1",
-    "nr": "Parabeln53",
+    "nr": "Parabeln52",
     "quelle": null,
     "frage": "Wie viele Nullstellen hat eine nach oben geöffnete Parabel mit dem Scheitel $S(d \\mid e)$?",
     "antwort": "Das sieht man an $e$:\n\n$e < 0$: zwei Nullstellen\n\n$e = 0$: eine Nullstelle (der Scheitel liegt auf der x-Achse)\n\n$e > 0$: keine Nullstelle",
@@ -980,17 +971,8 @@ const KATEGORIEN = [
     "thema": "Parabeln"
    },
    {
-    "id": "5ffddb9edaba",
-    "nr": "Parabeln54",
-    "quelle": null,
-    "frage": "Welche Wertemenge hat die Parabel $f(x) = a(x - d)^2 + e$?",
-    "antwort": "$a > 0$: alle $y \\geq e$\n\n$a < 0$: alle $y \\leq e$",
-    "bild": null,
-    "thema": "Parabeln"
-   },
-   {
     "id": "47766095966b",
-    "nr": "Parabeln55",
+    "nr": "Parabeln53",
     "quelle": null,
     "frage": "Wo steigt und wo fällt die Parabel $f(x) = a(x - d)^2 + e$ mit $a > 0$?",
     "antwort": "Für $x \\leq d$ fällt sie, für $x \\geq d$ steigt sie. Bei $a < 0$ ist es umgekehrt.",
@@ -999,7 +981,7 @@ const KATEGORIEN = [
    },
    {
     "id": "6120b6f7c978",
-    "nr": "Parabeln56",
+    "nr": "Parabeln54",
     "quelle": null,
     "frage": "Wo schneidet die Parabel $f(x) = ax^2 + bx + c$ die y-Achse?",
     "antwort": "Man kann es direkt ablesen:\n\n$$P(0 \\mid c)$$",
@@ -1133,19 +1115,19 @@ const KATEGORIEN = [
     "thema": "Funktionen aufstellen"
    },
    {
-    "id": "28a1ecc1603d",
+    "id": "a12c06cf22e0",
     "nr": "Funktionen14",
     "quelle": 23,
-    "frage": "Welche Bedingungen stecken in der Angabe „Sattelpunkt $S(2 \\mid 1)$“?",
+    "frage": "Welche Bedingungen stecken in dieser Angabe?\n\n„Sattelpunkt $S(2 \\mid 1)$“",
     "antwort": "Drei Stück:\n\n$f(2) = 1$ (Punkt liegt auf dem Graphen)\n\n$f'(2) = 0$ (waagerechte Tangente)\n\n$f''(2) = 0$ (Wendepunkt)",
     "bild": null,
     "thema": "Funktionen aufstellen"
    },
    {
-    "id": "8d79869482b7",
+    "id": "bc57ad409d1a",
     "nr": "Funktionen15",
     "quelle": 24,
-    "frage": "Welche Bedingungen stecken in der Angabe „Der Graph berührt die x-Achse bei $x = 3$“?",
+    "frage": "Welche Bedingungen stecken in dieser Angabe?\n\n„Der Graph berührt die x-Achse bei $x = 3$“",
     "antwort": "$f(3) = 0$ (Nullstelle)\n\n$f'(3) = 0$ (waagerechte Tangente, also Extrempunkt)",
     "bild": null,
     "thema": "Funktionen aufstellen"
@@ -1178,17 +1160,8 @@ const KATEGORIEN = [
     "thema": "Gleichungen lösen"
    },
    {
-    "id": "6c4c9fbe1f8f",
-    "nr": "Funktionen19",
-    "quelle": 28,
-    "frage": "Wann und wie benutzt man die Polynomdivision?",
-    "antwort": "Wenn man bei einer Gleichung 3. Grades (oder höher) $x$ nicht ausklammern kann, aber schon eine Lösung $x_1$ kennt (z. B. durch Raten oder aus dem Graphen).\n\nMan teilt den Term durch $(x - x_1)$. Der Grad sinkt um 1, und den Rest löst man z. B. mit der pq-Formel.",
-    "bild": null,
-    "thema": "Gleichungen lösen"
-   },
-   {
     "id": "9ca15a3e8484",
-    "nr": "Funktionen20",
+    "nr": "Funktionen19",
     "quelle": 29,
     "frage": "Wie löst man eine Gleichung der Form $ax^4 + bx^2 + c = 0$?",
     "antwort": "Mit Substitution: $z = x^2$ setzen. Dann entsteht $az^2 + bz + c = 0$.\n\nDiese quadratische Gleichung lösen und zurück einsetzen: $x = \\pm\\sqrt{z}$ (nur für $z \\geq 0$).\n\nBeispiel: $x^4 - 10x^2 + 9 = 0$ ergibt $z = 9$ oder $z = 1$, also $x = \\pm 3$ und $x = \\pm 1$.",
@@ -1197,7 +1170,7 @@ const KATEGORIEN = [
    },
    {
     "id": "e3df0bbba644",
-    "nr": "Funktionen21",
+    "nr": "Funktionen20",
     "quelle": 30,
     "frage": "Woran erkennt man bei einer ganzrationalen Funktion sofort Symmetrie zur y-Achse?",
     "antwort": "Es kommen nur gerade Exponenten vor (auch die Zahl ohne $x$ zählt als $x^0$):\n\n$$f(x) = a_4 x^4 + a_2 x^2 + a_0$$\n\nDann gilt $f(-x) = f(x)$.",
@@ -1206,7 +1179,7 @@ const KATEGORIEN = [
    },
    {
     "id": "5d52a7d0c3ca",
-    "nr": "Funktionen22",
+    "nr": "Funktionen21",
     "quelle": 31,
     "frage": "Woran erkennt man bei einer ganzrationalen Funktion sofort Symmetrie zum Ursprung?",
     "antwort": "Es kommen nur ungerade Exponenten vor (keine Zahl ohne $x$):\n\n$$f(x) = a_5 x^5 + a_3 x^3 + a_1 x$$\n\nDann gilt $f(-x) = -f(x)$.",
@@ -1215,7 +1188,7 @@ const KATEGORIEN = [
    },
    {
     "id": "9dbbcd474e9f",
-    "nr": "Funktionen23",
+    "nr": "Funktionen22",
     "quelle": 32,
     "frage": "Wie hilft die Symmetrie beim Aufstellen einer Funktion?",
     "antwort": "Man lässt die Potenzen weg, die nicht passen. So braucht man weniger Bedingungen.\n\n3. Grades, symmetrisch zum Ursprung: $f(x) = ax^3 + cx$\n\n4. Grades, symmetrisch zur y-Achse: $f(x) = ax^4 + bx^2 + c$",
@@ -1224,7 +1197,7 @@ const KATEGORIEN = [
    },
    {
     "id": "bf741593860b",
-    "nr": "Funktionen24",
+    "nr": "Funktionen23",
     "quelle": 33,
     "frage": "Zu welchem Punkt ist jedes Polynom 3. Grades punktsymmetrisch?",
     "antwort": "Zu ihrem Wendepunkt.",
@@ -1233,7 +1206,7 @@ const KATEGORIEN = [
    },
    {
     "id": "6d3f416411cf",
-    "nr": "Funktionen25",
+    "nr": "Funktionen24",
     "quelle": 34,
     "frage": "Wie lautet die Gleichung der Tangente im Kurvenpunkt $B(x_0 \\mid y_0)$?",
     "antwort": "$$y = f'(x_0) \\cdot (x - x_0) + y_0$$\n\nDabei ist $y_0 = f(x_0)$ und $f'(x_0)$ die Steigung der Tangente.",
@@ -1241,17 +1214,35 @@ const KATEGORIEN = [
     "thema": "Tangenten und Normalen"
    },
    {
-    "id": "c76cd80b3b73",
-    "nr": "Funktionen26",
+    "id": "47b89aa646e5",
+    "nr": "Funktionen25",
     "quelle": 35,
-    "frage": "Was bedeutet es, wenn sich zwei Kurven schneiden, berühren oder senkrecht schneiden?",
-    "antwort": "Schneiden: gleiche Funktionswerte, $f(x) = g(x)$\n\nBerühren: gleiche Funktionswerte und gleiche Steigungen, $f'(x) = g'(x)$\n\nSenkrecht schneiden: gleiche Funktionswerte und $f'(x) \\cdot g'(x) = -1$",
+    "frage": "Was gilt, wenn sich zwei Kurven $f$ und $g$ in einem Punkt **schneiden**?",
+    "antwort": "Im **Schnittpunkt** haben beide Kurven den gleichen Funktionswert:\n\n$$f(x) = g(x)$$",
+    "bild": null,
+    "thema": "Tangenten und Normalen"
+   },
+   {
+    "id": "0178e240e919",
+    "nr": "Funktionen26",
+    "quelle": null,
+    "frage": "Was gilt, wenn sich zwei Kurven $f$ und $g$ in einem Punkt **berühren**?",
+    "antwort": "Im **Berührpunkt** haben beide Kurven den gleichen Funktionswert:\n\n$$f(x) = g(x)$$\n\nund die gleiche Steigung:\n\n$$f'(x) = g'(x)$$",
+    "bild": null,
+    "thema": "Tangenten und Normalen"
+   },
+   {
+    "id": "f681082b1697",
+    "nr": "Funktionen27",
+    "quelle": null,
+    "frage": "Was gilt, wenn sich zwei Kurven $f$ und $g$ **senkrecht schneiden**?",
+    "antwort": "Beim **senkrechten Schnitt** haben beide Kurven den gleichen Funktionswert:\n\n$$f(x) = g(x)$$\n\nund die Steigungen ergeben multipliziert $-1$:\n\n$$f'(x) \\cdot g'(x) = -1$$",
     "bild": null,
     "thema": "Tangenten und Normalen"
    },
    {
     "id": "f683754edca2",
-    "nr": "Funktionen27",
+    "nr": "Funktionen28",
     "quelle": 36,
     "frage": "Wie berechnet man den Winkel zwischen zwei Kurven und den Winkel einer Kurve mit der x-Achse?",
     "antwort": "Mit den Steigungen $m_1$ und $m_2$ im Schnittpunkt:\n\n$$\\tan\\alpha = \\left|\\frac{m_2 - m_1}{1 + m_1 \\cdot m_2}\\right|$$\n\nWinkel mit der x-Achse:\n\n$$\\tan\\alpha = m$$",
@@ -1260,7 +1251,7 @@ const KATEGORIEN = [
    },
    {
     "id": "39cebed28d29",
-    "nr": "Funktionen28",
+    "nr": "Funktionen29",
     "quelle": 37,
     "frage": "Wie legt man von einem Punkt $P$ außerhalb der Kurve eine Tangente an die Kurve?",
     "antwort": "1. Allgemeine Tangente in einem beweglichen Kurvenpunkt $B(u \\mid f(u))$ aufschreiben:\n\n$$y = f'(u) \\cdot (x - u) + f(u)$$\n\n2. Die Koordinaten von $P$ für $x$ und $y$ einsetzen und nach $u$ auflösen.\n\n3. $u$ liefert die Berührpunkte, dann die Tangentengleichungen.",
@@ -1269,7 +1260,7 @@ const KATEGORIEN = [
    },
    {
     "id": "56a8f2bcef85",
-    "nr": "Funktionen29",
+    "nr": "Funktionen30",
     "quelle": 38,
     "frage": "Wie fällt man von einem Punkt $P$ außerhalb der Kurve das Lot auf die Kurve?",
     "antwort": "1. Allgemeine Normale in $B(u \\mid f(u))$ aufschreiben:\n\n$$y = -\\frac{1}{f'(u)} \\cdot (x - u) + f(u)$$\n\n2. Die Koordinaten von $P$ einsetzen und nach $u$ auflösen. Das ergibt den Lotfußpunkt.",
@@ -1278,7 +1269,7 @@ const KATEGORIEN = [
    },
    {
     "id": "322d9500eb34",
-    "nr": "Funktionen30",
+    "nr": "Funktionen31",
     "quelle": 39,
     "frage": "Wie löst man eine Extremwertaufgabe (Mini-Max-Aufgabe)?",
     "antwort": "1. Skizze machen. Die Größe aufschreiben, die möglichst groß oder klein werden soll (Zielfunktion).\n\n2. Mit einer Nebenbedingung alles auf eine Variable bringen.\n\n3. Ableiten, $A'(u) = 0$ setzen und lösen.\n\n4. Mit $A''(u)$ prüfen, ob es ein Maximum oder Minimum ist. Ränder nicht vergessen.",
@@ -1287,7 +1278,7 @@ const KATEGORIEN = [
    },
    {
     "id": "42923e5f2b7d",
-    "nr": "Funktionen31",
+    "nr": "Funktionen32",
     "quelle": 40,
     "frage": "Was ist eine Kurvenschar?",
     "antwort": "Viele Kurven, deren Gleichung außer $x$ noch einen Parameter enthält, z. B. $f_a(x) = x^3 - a x$. Zu jedem Wert von $a$ gehört eine Kurve der Schar.",
@@ -1296,7 +1287,7 @@ const KATEGORIEN = [
    },
    {
     "id": "1853d2260a44",
-    "nr": "Funktionen32",
+    "nr": "Funktionen33",
     "quelle": 41,
     "frage": "Was ist eine Ortskurve, und wie bestimmt man sie?",
     "antwort": "Die Kurve, auf der z. B. alle Hochpunkte oder Wendepunkte einer Kurvenschar liegen.\n\n1. Den Punkt allgemein berechnen, z. B. $W(t \\mid 3t - 12)$.\n\n2. $x = t$ nach dem Parameter auflösen und in $y = 3t - 12$ einsetzen.\n\n3. Ergebnis: $y = 3x - 12$",
