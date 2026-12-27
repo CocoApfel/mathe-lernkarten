@@ -2,7 +2,7 @@
 // Beim Installieren wird jede Datei frisch vom Server geholt (am Browser-Cache vorbei),
 // damit keine alte Fassung in den neuen Cache rutscht.
 // Automatisch erzeugt von werkzeuge/web_bauen.py.
-const CACHE = "matheapfel-feb0ecea38";
+const CACHE = "matheapfel-3dc4f21c2b";
 const DATEIEN = [
  "./",
  "HOCHLADEN.txt",

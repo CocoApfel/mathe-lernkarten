@@ -101,7 +101,7 @@ const KATEGORIEN = [
     "id": "85eec797234c",
     "nr": "Grundlagen11",
     "quelle": 22,
-    "frage": "Wie multipliziert man eine Zahl mit einer Klammer, z. B. $a \\cdot (b \\pm c)$?",
+    "frage": "Wie multipliziert man eine Zahl mit einer Klammer,\nz. B. $a \\cdot (b \\pm c)$?",
     "antwort": "Distributivgesetz: Jeder Summand in der Klammer wird mit $a$ multipliziert:\n\n$$a \\cdot (b \\pm c) = a \\cdot b \\pm a \\cdot c$$",
     "bild": null,
     "thema": "Klammerrechnen"
@@ -201,7 +201,7 @@ const KATEGORIEN = [
     "nr": "Grundlagen22",
     "quelle": 33,
     "frage": "Was gibt der Logarithmus $\\log_a b$ an?",
-    "antwort": "Er beantwortet die Frage: Mit welcher Hochzahl $n$ muss man $a$ potenzieren, damit $b$ herauskommt?\n\n$$a^n = b \\iff n = \\log_a b$$",
+    "antwort": "Er beantwortet die Frage:\n\nMit welcher Hochzahl $n$ muss man $a$ potenzieren, damit $b$ herauskommt?\n\n$$a^n = b \\iff n = \\log_a b$$",
     "bild": null,
     "thema": "Logarithmen"
    },
@@ -282,7 +282,7 @@ const KATEGORIEN = [
     "nr": "Geometrie3",
     "quelle": 41,
     "frage": "Wie berechnet man den Flächeninhalt eines Kreisrings?",
-    "antwort": "Große Kreisfläche minus kleine Kreisfläche:\n\n$$A = \\pi \\cdot (R^2 - r^2)$$\n\n$R$: äußerer Radius, $r$: innerer Radius",
+    "antwort": "Große Kreisfläche minus kleine Kreisfläche:\n\n$$A = \\pi \\cdot (R^2 - r^2)$$\n\n$R$: äußerer Radius\n\n$r$: innerer Radius",
     "bild": "f_kreisring.png",
     "thema": "Flächenformeln"
    },
@@ -336,7 +336,7 @@ const KATEGORIEN = [
     "nr": "Geometrie9",
     "quelle": 47,
     "frage": "Wie berechnet man den Flächeninhalt einer Raute?",
-    "antwort": "$$A = a \\cdot h = \\frac{1}{2} \\cdot e \\cdot f$$\n\nEine Raute hat vier gleich lange Seiten. Sie ist ein besonderes Parallelogramm und ein besonderer Drachen, deshalb passen beide Formeln.",
+    "antwort": "$$A = a \\cdot h = \\frac{1}{2} \\cdot e \\cdot f$$\n\nEine Raute hat vier gleich lange Seiten.\n\nSie ist ein besonderes Parallelogramm und ein besonderer Drachen, deshalb passen beide Formeln.",
     "bild": "f_raute.png",
     "thema": "Flächenformeln"
    },
@@ -453,7 +453,7 @@ const KATEGORIEN = [
     "nr": "Geometrie22",
     "quelle": 60,
     "frage": "Was besagt der Sinussatz?",
-    "antwort": "In jedem Dreieck ist das Verhältnis aus Seite und Sinus des gegenüberliegenden Winkels gleich:\n\n$$\\frac{a}{\\sin \\alpha} = \\frac{b}{\\sin \\beta} = \\frac{c}{\\sin \\gamma}$$\n\nAchtung: $\\sin^{-1}$ liefert nur Winkel bis $90^\\circ$. Ein stumpfer Winkel ist $180^\\circ$ minus dieses Ergebnis.",
+    "antwort": "In jedem Dreieck ist das Verhältnis aus Seite und Sinus des gegenüberliegenden Winkels gleich:\n\n$$\\frac{a}{\\sin \\alpha} = \\frac{b}{\\sin \\beta} = \\frac{c}{\\sin \\gamma}$$\n\nAchtung: $\\sin^{-1}$ liefert nur Winkel bis $90^\\circ$.\n\nEin stumpfer Winkel ist $180^\\circ$ minus dieses Ergebnis.",
     "bild": "t_dreieck.png",
     "thema": "Winkelfunktionen am Dreieck"
    },
@@ -515,7 +515,7 @@ const KATEGORIEN = [
     "id": "d0da215033f0",
     "nr": "Parabeln2",
     "quelle": 2,
-    "frage": "Eine Gerade hat die Steigung $m$ und geht durch den Punkt $Q(x_0 \\mid y_0)$. Wie stellt man ihre Gleichung auf?",
+    "frage": "Eine Gerade hat die Steigung $m$ und geht durch den Punkt $Q(x_0 \\mid y_0)$.\nWie stellt man ihre Gleichung auf?",
     "antwort": "Mit der Punkt-Steigungs-Form:\n\n$$y = m \\cdot (x - x_0) + y_0$$",
     "bild": null,
     "thema": "Geraden"
@@ -606,7 +606,7 @@ const KATEGORIEN = [
     "nr": "Parabeln12",
     "quelle": 65,
     "frage": "Wie zeichnet man eine Gerade $y = mx + b$ in ein Koordinatensystem?",
-    "antwort": "$m$ ist die Steigung, $b$ ist der y-Achsenabschnitt.\n\n1. Den Punkt $(0 \\mid b)$ auf der y-Achse markieren.\n\n2. Von dort das Steigungsdreieck zeichnen: 1 nach rechts und $m$ nach oben (bei negativem $m$ nach unten).\n\n3. Die beiden Punkte verbinden.",
+    "antwort": "$m$ ist die Steigung, $b$ ist der y-Achsenabschnitt.\n\n1. Den Punkt $(0 \\mid b)$ auf der y-Achse markieren.\n\n2. Von dort das Steigungsdreieck zeichnen:\n\n1 nach rechts und $m$ nach oben (bei negativem $m$ nach unten).\n\n3. Die beiden Punkte verbinden.",
     "bild": "g_zeichnen.png",
     "thema": "Geraden"
    },
@@ -615,7 +615,7 @@ const KATEGORIEN = [
     "nr": "Parabeln13",
     "quelle": null,
     "frage": "Was bedeuten $m$ und $n$ in der Geradengleichung $g(x) = mx + n$?",
-    "antwort": "$m$: Steigung (bei $m < 0$ fällt die Gerade)\n\n$n$: y-Achsenabschnitt. Die Gerade schneidet die y-Achse in $(0 \\mid n)$.",
+    "antwort": "$m$: Steigung (bei $m < 0$ fällt die Gerade)\n\n$n$: y-Achsenabschnitt\n\nDie Gerade schneidet die y-Achse in $(0 \\mid n)$.",
     "bild": "p_m_n.png",
     "thema": "Geraden"
    },
@@ -624,7 +624,7 @@ const KATEGORIEN = [
     "nr": "Parabeln14",
     "quelle": null,
     "frage": "Wie bestimmt man den Schnittpunkt zweier Geraden $g$ und $h$?",
-    "antwort": "Die Funktionsterme gleichsetzen: $m_1 x + n_1 = m_2 x + n_2$\n\nNach $x$ auflösen, dann den y-Wert durch Einsetzen berechnen.\n\nHaben die Geraden dieselbe Steigung, gibt es keinen Schnittpunkt (parallel) oder unendlich viele (identisch).",
+    "antwort": "Die Funktionsterme gleichsetzen: $m_1 x + n_1 = m_2 x + n_2$\n\nNach $x$ auflösen, dann den y-Wert durch Einsetzen berechnen.\n\nHaben die Geraden dieselbe Steigung, gibt es\n\nkeinen Schnittpunkt (parallel)\n\noder unendlich viele (identisch).",
     "bild": "p_schnitt_geraden.png",
     "thema": "Geraden"
    },
@@ -669,7 +669,7 @@ const KATEGORIEN = [
     "nr": "Parabeln19",
     "quelle": null,
     "frage": "Was ist eine Funktion?",
-    "antwort": "Eine Funktion ordnet jedem x-Wert genau einen y-Wert zu.\n\n$f(x)$ (gelesen „f von x“) ist der Funktionswert an der Stelle $x$. Beispiel: Für $f(x) = x^2$ ist $f(3) = 9$, also liegt $P(3 \\mid 9)$ auf dem Graphen.",
+    "antwort": "Eine Funktion ordnet jedem x-Wert genau einen y-Wert zu.\n\n$f(x)$ (gelesen „f von x“) ist der Funktionswert an der Stelle $x$.\n\nBeispiel: Für $f(x) = x^2$ ist $f(3) = 9$,\n\nalso liegt $P(3 \\mid 9)$ auf dem Graphen.",
     "bild": null,
     "thema": "Funktionen"
    },
@@ -687,7 +687,7 @@ const KATEGORIEN = [
     "nr": "Parabeln21",
     "quelle": 15,
     "frage": "Woran erkennt man, ob eine quadratische Gleichung keine, eine oder zwei Lösungen hat?",
-    "antwort": "An der Diskriminante $\\textcolor{#c62828}{D}$. Das ist der rote Term unter der Wurzel.\n\n$\\textcolor{#c62828}{D} > 0$: zwei Lösungen\n\n$\\textcolor{#c62828}{D} = 0$: eine Lösung\n\n$\\textcolor{#c62828}{D} < 0$: keine Lösung\n\n## abc-Formel für $ax^2 + bx + c = 0$\n\n$$x_{1,2} = \\frac{-b \\pm \\sqrt{\\color{#c62828}{b^2 - 4ac}}}{2a}$$\n\n## pq-Formel für $x^2 + px + q = 0$\n\n$$x_{1,2} = -\\frac{p}{2} \\pm \\sqrt{\\color{#c62828}{\\left(\\frac{p}{2}\\right)^2 - q}}$$",
+    "antwort": "An der Diskriminante $\\textcolor{#c62828}{D}$.\n\nDas ist der rote Term unter der Wurzel.\n\n$\\textcolor{#c62828}{D} > 0$: zwei Lösungen\n\n$\\textcolor{#c62828}{D} = 0$: eine Lösung\n\n$\\textcolor{#c62828}{D} < 0$: keine Lösung\n\n## abc-Formel für $ax^2 + bx + c = 0$\n\n$$x_{1,2} = \\frac{-b \\pm \\sqrt{\\color{#c62828}{b^2 - 4ac}}}{2a}$$\n\n## pq-Formel für $x^2 + px + q = 0$\n\n$$x_{1,2} = -\\frac{p}{2} \\pm \\sqrt{\\color{#c62828}{\\left(\\frac{p}{2}\\right)^2 - q}}$$",
     "bild": null,
     "thema": "Gleichungen"
    },
@@ -696,7 +696,7 @@ const KATEGORIEN = [
     "nr": "Parabeln22",
     "quelle": 19,
     "frage": "Was sagt der Satz vom Nullprodukt?",
-    "antwort": "Ein Produkt ist genau dann null, wenn mindestens ein Faktor null ist. Man darf also jeden Faktor einzeln null setzen.\n\nBeispiel:\n\n$$x \\cdot (x + 4) \\cdot (x - 2) \\cdot (x + 1) = 0$$\n\n$$x_1 = 0, \\; x_2 = -4, \\; x_3 = 2, \\; x_4 = -1$$",
+    "antwort": "Ein Produkt ist genau dann null, wenn mindestens ein Faktor null ist.\n\nMan darf also jeden Faktor einzeln null setzen.\n\nBeispiel:\n\n$$x \\cdot (x + 4) \\cdot (x - 2) \\cdot (x + 1) = 0$$\n\n$$x_1 = 0, \\; x_2 = -4, \\; x_3 = 2, \\; x_4 = -1$$",
     "bild": null,
     "thema": "Gleichungen"
    },
@@ -705,7 +705,7 @@ const KATEGORIEN = [
     "nr": "Parabeln23",
     "quelle": 26,
     "frage": "Mit welchen Verfahren kann man ein Gleichungssystem\naus zwei Gleichungen mit zwei Unbekannten lösen?",
-    "antwort": "Additionsverfahren, Subtraktionsverfahren, Gleichsetzungsverfahren und Einsetzungsverfahren.\n\nMeistens ist es egal, welches man nimmt. Am besten das, das am einfachsten aussieht.",
+    "antwort": "Additionsverfahren, Subtraktionsverfahren, Gleichsetzungsverfahren und Einsetzungsverfahren.\n\nMeistens ist es egal, welches man nimmt.\n\nAm besten das, das am einfachsten aussieht.",
     "bild": null,
     "thema": "Gleichungssysteme"
    },
@@ -714,7 +714,7 @@ const KATEGORIEN = [
     "nr": "Parabeln24",
     "quelle": 27,
     "frage": "Wie funktioniert das Additionsverfahren?\n\n(2 Gleichungen, 2 Unbekannte)",
-    "antwort": "1. Falls nötig, die Gleichungen ordnen: Nenner und Klammern beseitigen, $x$ unter $x$ und $y$ unter $y$ schreiben.\n\n2. Eine oder beide Gleichungen so multiplizieren, dass vor $x$ (oder vor $y$) dieselbe Zahl mit verschiedenem Vorzeichen steht, z. B. $6x$ und $-6x$.\n\n3. Beide Gleichungen addieren. Dabei fällt $x$ weg.\n\nBeispiel:\n\n$$\\begin{aligned} \\text{I: } & x + y = 5 \\\\ \\text{II: } & x - y = 1 \\end{aligned}$$\n\nI + II: $2x = 6$, also $x = 3$.\n\nIn I einsetzen: $3 + y = 5$, also $y = 2$.",
+    "antwort": "1. Falls nötig, die Gleichungen ordnen:\n\nNenner und Klammern beseitigen.\n\n$x$ unter $x$ und $y$ unter $y$ schreiben.\n\n2. Eine oder beide Gleichungen so multiplizieren, dass vor $x$ (oder vor $y$) dieselbe Zahl mit verschiedenem Vorzeichen steht.\n\nBeispiel: $6x$ und $-6x$\n\n3. Beide Gleichungen addieren. Dabei fällt $x$ weg.\n\nBeispiel:\n\n$$\\begin{aligned} \\text{I: } & x + y = 5 \\\\ \\text{II: } & x - y = 1 \\end{aligned}$$\n\nI + II: $2x = 6$, also $x = 3$.\n\nIn I einsetzen: $3 + y = 5$, also $y = 2$.",
     "bild": null,
     "thema": "Gleichungssysteme"
    },
@@ -723,7 +723,7 @@ const KATEGORIEN = [
     "nr": "Parabeln25",
     "quelle": 29,
     "frage": "Wie funktioniert das Subtraktionsverfahren?\n\n(2 Gleichungen, 2 Unbekannte)",
-    "antwort": "1. Falls nötig, die Gleichungen ordnen: Nenner und Klammern beseitigen, $x$ unter $x$ und $y$ unter $y$ schreiben.\n\n2. Eine oder beide Gleichungen so multiplizieren, dass vor $x$ (oder vor $y$) in beiden dieselbe Zahl steht.\n\n3. Die Gleichungen voneinander abziehen. Dabei fällt $x$ weg.\n\nBeispiel:\n\n$$\\begin{aligned} \\text{I: } & 2x + y = 7 \\\\ \\text{II: } & x + y = 4 \\end{aligned}$$\n\nI − II: $x = 3$\n\nIn II einsetzen: $3 + y = 4$, also $y = 1$.",
+    "antwort": "1. Falls nötig, die Gleichungen ordnen:\n\nNenner und Klammern beseitigen.\n\n$x$ unter $x$ und $y$ unter $y$ schreiben.\n\n2. Eine oder beide Gleichungen so multiplizieren, dass vor $x$ (oder vor $y$) in beiden dieselbe Zahl steht.\n\n3. Die Gleichungen voneinander abziehen. Dabei fällt $x$ weg.\n\nBeispiel:\n\n$$\\begin{aligned} \\text{I: } & 2x + y = 7 \\\\ \\text{II: } & x + y = 4 \\end{aligned}$$\n\nI − II: $x = 3$\n\nIn II einsetzen: $3 + y = 4$, also $y = 1$.",
     "bild": null,
     "thema": "Gleichungssysteme"
    },
@@ -767,8 +767,8 @@ const KATEGORIEN = [
     "id": "a5bb05ef82d6",
     "nr": "Parabeln30",
     "quelle": 90,
-    "frage": "Woran erkennt man bei $y = ax^2 + bx + c$, ob die Parabel nach oben oder unten geöffnet ist und ob sie breiter oder schmaler ist?",
-    "antwort": "Alles hängt an der Zahl $a$ vor $x^2$:\n\n$a > 0$: nach oben geöffnet. $a < 0$: nach unten geöffnet.\n\n$-1 < a < 1$: breiter als die Normalparabel.\n\n$a < -1$ oder $a > 1$: schmaler als die Normalparabel.",
+    "frage": "Woran erkennt man bei $y = ax^2 + bx + c$,\nob die Parabel nach oben oder unten geöffnet ist und ob sie breiter oder schmaler ist?",
+    "antwort": "Alles hängt an der Zahl $a$ vor $x^2$:\n\n$a > 0$: nach oben geöffnet\n\n$a < 0$: nach unten geöffnet\n\n$-1 < a < 1$: breiter als die Normalparabel.\n\n$a < -1$ oder $a > 1$: schmaler als die Normalparabel.",
     "bild": null,
     "thema": "Parabeln"
    },
@@ -786,7 +786,7 @@ const KATEGORIEN = [
     "nr": "Parabeln32",
     "quelle": 93,
     "frage": "Wie berechnet man die Schnittpunkte einer Parabel mit der x-Achse?",
-    "antwort": "Das sind die Nullstellen: $y = 0$ setzen und die Gleichung lösen, meistens mit der abc-Formel oder der pq-Formel.\n\nEs kann keine, eine oder zwei Lösungen geben.",
+    "antwort": "Das sind die Nullstellen:\n\n$y = 0$ setzen und die Gleichung lösen, meistens mit der abc-Formel oder der pq-Formel.\n\nEs kann keine, eine oder zwei Lösungen geben.",
     "bild": "p_achsenschnitt_x.png",
     "thema": "Parabeln"
    },
@@ -795,7 +795,7 @@ const KATEGORIEN = [
     "nr": "Parabeln33",
     "quelle": null,
     "frage": "Wie berechnet man den Schnittpunkt einer Parabel mit der y-Achse?",
-    "antwort": "$x = 0$ einsetzen. Man bekommt sofort den y-Wert.\n\nBei $y = ax^2 + bx + c$ ist das der Punkt $(0 \\mid c)$.",
+    "antwort": "$x = 0$ einsetzen.\n\nMan bekommt sofort den y-Wert.\n\nBei $y = ax^2 + bx + c$ ist das der Punkt $(0 \\mid c)$.",
     "bild": "p_achsenschnitt_y.png",
     "thema": "Parabeln"
    },
@@ -804,7 +804,7 @@ const KATEGORIEN = [
     "nr": "Parabeln34",
     "quelle": 95,
     "frage": "Wie wandelt man die Linearfaktorform in die Normalform um, und umgekehrt?",
-    "antwort": "Linearfaktorform zu Normalform: Die Klammern in $y = a(x - x_1)(x - x_2)$ ausmultiplizieren.\n\nNormalform zu Linearfaktorform: Die Nullstellen $x_1$, $x_2$ von $y = ax^2 + bx + c$ berechnen und einsetzen.\n\nBei nur einer Nullstelle: $y = a(x - x_1)^2$. Ohne Nullstelle gibt es keine Linearfaktorform.",
+    "antwort": "**Linearfaktorform zu Normalform:**\n\nDie Klammern in $y = a(x - x_1)(x - x_2)$ ausmultiplizieren.\n\n**Normalform zu Linearfaktorform:**\n\nDie Nullstellen $x_1$, $x_2$ von $y = ax^2 + bx + c$ berechnen und einsetzen.\n\nBei nur einer Nullstelle: $y = a(x - x_1)^2$\n\nOhne Nullstelle gibt es keine Linearfaktorform.",
     "bild": null,
     "thema": "Parabeln"
    },
@@ -813,7 +813,7 @@ const KATEGORIEN = [
     "nr": "Parabeln35",
     "quelle": 97,
     "frage": "Wie wandelt man die Scheitelform in die Normalform um, und umgekehrt?",
-    "antwort": "Scheitelform zu Normalform: Die Klammer in $y = a(x - d)^2 + e$ mit der binomischen Formel auflösen und zusammenfassen.\n\nNormalform zu Scheitelform: Zuerst den Scheitelpunkt berechnen, mit quadratischer Ergänzung oder mit der Formel $d = -\\frac{b}{2a}$ und $e = f(d)$. Dann $d$, $e$ und das $a$ aus der Normalform in die Scheitelform einsetzen.\n\nBeispiel:\n\n$$\\begin{aligned} y &= 2(x - 1)^2 + 3 \\\\ &= 2(x^2 - 2x + 1) + 3 \\\\ &= 2x^2 - 4x + 5 \\end{aligned}$$\n\nZurück: $d = -\\frac{-4}{2 \\cdot 2} = 1$ und $e = f(1) = 2 - 4 + 5 = 3$, also $y = 2(x - 1)^2 + 3$.",
+    "antwort": "**Scheitelform zu Normalform:**\n\nDie Klammer in $y = a(x - d)^2 + e$ mit der binomischen Formel auflösen und zusammenfassen.\n\n**Normalform zu Scheitelform:**\n\n1. Den Scheitelpunkt berechnen, mit quadratischer Ergänzung oder mit der Formel $d = -\\frac{b}{2a}$ und $e = f(d)$.\n\n2. $d$, $e$ und das $a$ aus der Normalform in die Scheitelform einsetzen.\n\nBeispiel:\n\n$$\\begin{aligned} y &= 2(x - 1)^2 + 3 \\\\ &= 2(x^2 - 2x + 1) + 3 \\\\ &= 2x^2 - 4x + 5 \\end{aligned}$$\n\nZurück:\n\n$d = -\\frac{-4}{2 \\cdot 2} = 1$\n\n$e = f(1) = 2 - 4 + 5 = 3$\n\nalso $y = 2(x - 1)^2 + 3$",
     "bild": null,
     "thema": "Parabeln"
    },
@@ -822,7 +822,7 @@ const KATEGORIEN = [
     "nr": "Parabeln36",
     "quelle": 99,
     "frage": "Wie zeichnet man eine Normalparabel?",
-    "antwort": "Scheitelpunkt berechnen und dort die Parabelschablone anlegen. Dabei auf die Öffnung achten (nach oben oder unten).\n\nMan kann auch eine Wertetabelle machen.",
+    "antwort": "Scheitelpunkt berechnen und dort die Parabelschablone anlegen.\n\nDabei auf die Öffnung achten (nach oben oder unten).\n\nMan kann auch eine Wertetabelle machen.",
     "bild": null,
     "thema": "Parabeln"
    },
@@ -857,7 +857,7 @@ const KATEGORIEN = [
     "id": "83ef2ea14392",
     "nr": "Parabeln40",
     "quelle": 105,
-    "frage": "Wie stellt man die Gleichung einer allgemeinen Parabel auf, wenn der Scheitelpunkt und ein weiterer Punkt bekannt sind?",
+    "frage": "Wie stellt man die Gleichung einer allgemeinen Parabel auf,\nwenn der Scheitelpunkt und ein weiterer Punkt bekannt sind?",
     "antwort": "1. Den Scheitelpunkt in die Scheitelform $y = a(x - d)^2 + e$ einsetzen.\n\n2. Den anderen Punkt für $x$ und $y$ einsetzen und $a$ ausrechnen.\n\n3. Für die Normalform die Klammer auflösen.",
     "bild": null,
     "thema": "Parabeln"
@@ -866,8 +866,8 @@ const KATEGORIEN = [
     "id": "cce056904985",
     "nr": "Parabeln41",
     "quelle": 107,
-    "frage": "Wie bestimmt man die Schnittpunkte einer Parabel mit einer Geraden, und wie viele kann es geben?",
-    "antwort": "Die beiden Funktionsterme gleichsetzen und die quadratische Gleichung lösen.\n\nEs gibt keinen, einen oder zwei Schnittpunkte. Bei genau einem Punkt berührt die Gerade die Parabel (Tangente).\n\nBeispiel: $f(x) = x^2$ und $g(x) = x + 2$\n\n$$x^2 = x + 2 \\;\\Rightarrow\\; x^2 - x - 2 = 0$$\n\nLösungen: $x_1 = -1$ und $x_2 = 2$\n\nSchnittpunkte: $S_1(-1 \\mid 1)$ und $S_2(2 \\mid 4)$",
+    "frage": "Wie bestimmt man die Schnittpunkte einer Parabel mit einer Geraden,\nund wie viele kann es geben?",
+    "antwort": "Die beiden Funktionsterme gleichsetzen und die quadratische Gleichung lösen.\n\nEs gibt keinen, einen oder zwei Schnittpunkte.\n\nBei genau einem Punkt berührt die Gerade die Parabel (Tangente).\n\nBeispiel: $f(x) = x^2$ und $g(x) = x + 2$\n\n$$x^2 = x + 2 \\;\\Rightarrow\\; x^2 - x - 2 = 0$$\n\nLösungen: $x_1 = -1$ und $x_2 = 2$\n\nSchnittpunkte: $S_1(-1 \\mid 1)$ und $S_2(2 \\mid 4)$",
     "bild": "p_schnitt_parabel_gerade.png",
     "thema": "Parabeln"
    },
@@ -875,8 +875,8 @@ const KATEGORIEN = [
     "id": "5b471214e520",
     "nr": "Parabeln42",
     "quelle": null,
-    "frage": "Wie bestimmt man die Schnittpunkte zweier Parabeln, und wie viele kann es geben?",
-    "antwort": "Die beiden Funktionsterme gleichsetzen und die Gleichung lösen.\n\nEntsteht eine quadratische Gleichung, gibt es keinen, einen oder zwei Schnittpunkte.\n\nFällt $x^2$ weg (gleiches $a$), entsteht eine lineare Gleichung. Dann gibt es meistens genau einen Schnittpunkt.\n\nBeispiel: $f(x) = x^2$ und $g(x) = -x^2 + 2$\n\n$$x^2 = -x^2 + 2 \\;\\Rightarrow\\; 2x^2 = 2 \\;\\Rightarrow\\; x^2 = 1$$\n\nLösungen: $x_1 = -1$ und $x_2 = 1$\n\nSchnittpunkte: $S_1(-1 \\mid 1)$ und $S_2(1 \\mid 1)$",
+    "frage": "Wie bestimmt man die Schnittpunkte zweier Parabeln,\nund wie viele kann es geben?",
+    "antwort": "Die beiden Funktionsterme gleichsetzen und die Gleichung lösen.\n\nEntsteht eine quadratische Gleichung, gibt es keinen, einen oder zwei Schnittpunkte.\n\nFällt $x^2$ weg (gleiches $a$), entsteht eine lineare Gleichung.\n\nDann gibt es meistens genau einen Schnittpunkt.\n\nBeispiel: $f(x) = x^2$ und $g(x) = -x^2 + 2$\n\n$$x^2 = -x^2 + 2 \\;\\Rightarrow\\; 2x^2 = 2 \\;\\Rightarrow\\; x^2 = 1$$\n\nLösungen: $x_1 = -1$ und $x_2 = 1$\n\nSchnittpunkte: $S_1(-1 \\mid 1)$ und $S_2(1 \\mid 1)$",
     "bild": "p_schnitt_parabeln.png",
     "thema": "Parabeln"
    },
@@ -885,7 +885,7 @@ const KATEGORIEN = [
     "nr": "Parabeln43",
     "quelle": null,
     "frage": "Welche Eigenschaften hat die Normalparabel $f(x) = x^2$?",
-    "antwort": "Scheitel $S(0 \\mid 0)$, das ist ihr tiefster Punkt.\n\nSie ist nach oben geöffnet und symmetrisch zur y-Achse.\n\nLinks vom Scheitel fällt sie, rechts steigt sie.\n\nWertemenge: alle $y \\geq 0$. Einzige Nullstelle: $x = 0$.",
+    "antwort": "Scheitel $S(0 \\mid 0)$, das ist ihr tiefster Punkt.\n\nSie ist nach oben geöffnet und symmetrisch zur y-Achse.\n\nLinks vom Scheitel fällt sie, rechts steigt sie.\n\nWertemenge: alle $y \\geq 0$\n\nEinzige Nullstelle: $x = 0$",
     "bild": "p_normalparabeln.png",
     "thema": "Parabeln"
    },
@@ -894,7 +894,7 @@ const KATEGORIEN = [
     "nr": "Parabeln44",
     "quelle": null,
     "frage": "Wie zeichnet man eine Normalparabel vom Scheitel aus, ohne Wertetabelle und ohne Schablone?",
-    "antwort": "Vom Scheitel aus 1 zur Seite und 1 nach oben, 2 zur Seite und 4 nach oben, 3 zur Seite und 9 nach oben, jeweils nach links und rechts.",
+    "antwort": "Vom Scheitel aus, jeweils nach links und rechts:\n\n1 zur Seite und 1 nach oben\n\n2 zur Seite und 4 nach oben\n\n3 zur Seite und 9 nach oben",
     "bild": null,
     "thema": "Parabeln"
    },
@@ -903,7 +903,7 @@ const KATEGORIEN = [
     "nr": "Parabeln45",
     "quelle": null,
     "frage": "Wann heißt eine Parabel $f(x) = ax^2 + bx + c$ Normalparabel?",
-    "antwort": "Wenn $a = 1$ (nach oben geöffnet) oder $a = -1$ (nach unten geöffnet) ist, ganz egal, welche Werte $b$ und $c$ haben.",
+    "antwort": "Wenn $a = 1$ (nach oben geöffnet) oder $a = -1$ (nach unten geöffnet) ist.\n\nGanz egal, welche Werte $b$ und $c$ haben.",
     "bild": null,
     "thema": "Parabeln"
    },
@@ -921,7 +921,7 @@ const KATEGORIEN = [
     "nr": "Parabeln47",
     "quelle": null,
     "frage": "Wohin verschiebt $d$ die Parabel $f(x) = a(x - d)^2$?",
-    "antwort": "Um $d$ Einheiten in x-Richtung: bei $d > 0$ nach rechts, bei $d < 0$ nach links.\n\nAchtung: $y = (x - 2)^2$ ist nach rechts verschoben, $y = (x + 2)^2$ nach links.",
+    "antwort": "Um $d$ Einheiten in x-Richtung:\n\nbei $d > 0$ nach rechts\n\nbei $d < 0$ nach links\n\nAchtung:\n\n$y = (x - 2)^2$ ist nach rechts verschoben.\n\n$y = (x + 2)^2$ ist nach links verschoben.",
     "bild": "p_verschiebung_d.png",
     "thema": "Parabeln"
    },
@@ -930,7 +930,7 @@ const KATEGORIEN = [
     "nr": "Parabeln48",
     "quelle": null,
     "frage": "Was kann man an der Scheitelform $f(x) = a(x - d)^2 + e$ ablesen?",
-    "antwort": "Den Scheitel $S(d \\mid e)$.\n\n$a$: Öffnung und Form\n\n$d$: Verschiebung in x-Richtung, $e$: Verschiebung in y-Richtung\n\nDie Symmetrieachse ist die senkrechte Gerade $x = d$.",
+    "antwort": "Den Scheitel $S(d \\mid e)$.\n\n$a$: Öffnung und Form\n\n$d$: Verschiebung in x-Richtung\n\n$e$: Verschiebung in y-Richtung\n\nDie Symmetrieachse ist die senkrechte Gerade $x = d$.",
     "bild": "p_scheitelform.png",
     "thema": "Parabeln"
    },
@@ -956,7 +956,7 @@ const KATEGORIEN = [
     "id": "8d679b6d030d",
     "nr": "Parabeln51",
     "quelle": null,
-    "frage": "Wie bringt man $f(x) = ax^2 + bx + c$ in die Scheitelform, wenn $a \\neq 1$ ist? Beispiel: $2x^2 - 8x + 5$",
+    "frage": "Wie bringt man $f(x) = ax^2 + bx + c$ in die Scheitelform, wenn $a \\neq 1$ ist?\nBeispiel: $2x^2 - 8x + 5$",
     "antwort": "Zuerst $a$ ausklammern, dann quadratisch ergänzen:\n\n$$2(x^2 - 4x) + 5 = 2\\big((x - 2)^2 - 4\\big) + 5$$\n\n$$= 2(x - 2)^2 - 3$$\n\nScheitel: $S(2 \\mid -3)$",
     "bild": null,
     "thema": "Parabeln"
@@ -984,16 +984,7 @@ const KATEGORIEN = [
     "nr": "Parabeln54",
     "quelle": null,
     "frage": "Wo steigt und wo fällt die Parabel $f(x) = a(x - d)^2 + e$ mit $a > 0$?",
-    "antwort": "Für $x \\leq d$ fällt sie, für $x \\geq d$ steigt sie. Bei $a < 0$ ist es umgekehrt.",
-    "bild": null,
-    "thema": "Parabeln"
-   },
-   {
-    "id": "6120b6f7c978",
-    "nr": "Parabeln55",
-    "quelle": null,
-    "frage": "Wo schneidet die Parabel $f(x) = ax^2 + bx + c$ die y-Achse?",
-    "antwort": "Man kann es direkt ablesen:\n\n$$P(0 \\mid c)$$",
+    "antwort": "Für $x \\leq d$ fällt sie.\n\nFür $x \\geq d$ steigt sie.\n\nBei $a < 0$ ist es umgekehrt.",
     "bild": null,
     "thema": "Parabeln"
    }
@@ -1029,7 +1020,7 @@ const KATEGORIEN = [
     "nr": "Funktionen3",
     "quelle": 3,
     "frage": "Wie wird aus einer Sekante eine Tangente?",
-    "antwort": "Der zweite Schnittpunkt wandert auf der Kurve immer näher an den Punkt $P$ heran, bis er mit ihm zusammenfällt. Dabei dreht sich die Sekante und wird zur Tangente in $P$.",
+    "antwort": "Der zweite Schnittpunkt wandert auf der Kurve immer näher an den Punkt $P$ heran, bis er mit ihm zusammenfällt.\n\nDabei dreht sich die Sekante und wird zur Tangente in $P$.",
     "bild": "f_sekante_tangente.png",
     "thema": "Ableitung"
    },
@@ -1038,7 +1029,7 @@ const KATEGORIEN = [
     "nr": "Funktionen4",
     "quelle": 4,
     "frage": "Wie lautet die Potenzregel fürs Ableiten?",
-    "antwort": "$$f(x) = x^n \\;\\Rightarrow\\; f'(x) = n \\cdot x^{n-1}$$\n\nDer alte Exponent kommt als Faktor nach vorne, dann wird der Exponent um 1 kleiner. Beispiel: $(x^{20})' = 20x^{19}$",
+    "antwort": "$$f(x) = x^n \\;\\Rightarrow\\; f'(x) = n \\cdot x^{n-1}$$\n\nDer alte Exponent kommt als Faktor nach vorne, dann wird der Exponent um 1 kleiner.\n\nBeispiel: $(x^{20})' = 20x^{19}$",
     "bild": null,
     "thema": "Ableitungsregeln"
    },
@@ -1083,7 +1074,7 @@ const KATEGORIEN = [
     "nr": "Funktionen9",
     "quelle": 10,
     "frage": "Was bedeutet eine doppelte Nullstelle für den Graphen?",
-    "antwort": "Der Graph schneidet die x-Achse dort nicht, sondern berührt sie nur. An dieser Stelle hat er einen Extrempunkt auf der x-Achse: $f(x_0) = 0$ und $f'(x_0) = 0$.",
+    "antwort": "Der Graph schneidet die x-Achse dort nicht, sondern berührt sie nur.\n\nAn dieser Stelle hat er einen Extrempunkt auf der x-Achse:\n\n$f(x_0) = 0$ und $f'(x_0) = 0$",
     "bild": "f_doppelte_nullstelle.png",
     "thema": "Kurvendiskussion"
    },
@@ -1101,7 +1092,7 @@ const KATEGORIEN = [
     "nr": "Funktionen11",
     "quelle": 20,
     "frage": "Was ist ein Polynom (eine ganzrationale Funktion) $n$-ten Grades?",
-    "antwort": "Eine Summe von Potenzen von $x$ mit Zahlen davor (Koeffizienten). Die höchste Potenz ist $n$:\n\n$$f(x) = a_n x^n + \\dots + a_2 x^2 + a_1 x + a_0, \\quad a_n \\neq 0$$\n\nEin Polynom 2. Grades heißt Parabel, z. B. $f(x) = x^2$. Ab dem 3. Grad sagt man Polynom, z. B. Polynom 3. Grades.",
+    "antwort": "Eine Summe von Potenzen von $x$ mit Zahlen davor (Koeffizienten).\n\nDie höchste Potenz ist $n$:\n\n$$f(x) = a_n x^n + \\dots + a_2 x^2 + a_1 x + a_0, \\quad a_n \\neq 0$$\n\nEin Polynom 2. Grades heißt Parabel, z. B. $f(x) = x^2$.\n\nAb dem 3. Grad sagt man Polynom, z. B. Polynom 3. Grades.",
     "bild": null,
     "thema": "Ganzrationale Funktionen"
    },
@@ -1110,7 +1101,7 @@ const KATEGORIEN = [
     "nr": "Funktionen12",
     "quelle": 21,
     "frage": "Wie sieht die Produktform (Linearfaktorform) einer ganzrationalen Funktion aus?",
-    "antwort": "$$f(x) = a \\cdot (x - x_1) \\cdot (x - x_2) \\cdot \\ldots \\cdot (x - x_n)$$\n\n$x_1, \\dots, x_n$ sind die Nullstellen. Man kann sie direkt ablesen. (Das geht nur, wenn die Funktion $n$ reelle Nullstellen hat.)",
+    "antwort": "$$f(x) = a \\cdot (x - x_1) \\cdot (x - x_2) \\cdot \\ldots \\cdot (x - x_n)$$\n\n$x_1, \\dots, x_n$ sind die Nullstellen.\n\nMan kann sie direkt ablesen.\n\n(Das geht nur, wenn die Funktion $n$ reelle Nullstellen hat.)",
     "bild": null,
     "thema": "Ganzrationale Funktionen"
    },
@@ -1119,7 +1110,7 @@ const KATEGORIEN = [
     "nr": "Funktionen13",
     "quelle": 22,
     "frage": "Wie viele Bedingungen braucht man, um eine ganzrationale Funktion $n$-ten Grades aufzustellen?",
-    "antwort": "$n + 1$ Bedingungen, weil es $n + 1$ Koeffizienten gibt. Für eine Funktion 3. Grades $f(x) = ax^3 + bx^2 + cx + d$ also vier.",
+    "antwort": "$n + 1$ Bedingungen, weil es $n + 1$ Koeffizienten gibt.\n\nFür eine Funktion 3. Grades $f(x) = ax^3 + bx^2 + cx + d$ also vier.",
     "bild": null,
     "thema": "Funktionen aufstellen"
    },
@@ -1146,7 +1137,7 @@ const KATEGORIEN = [
     "nr": "Funktionen16",
     "quelle": 25,
     "frage": "Wie stellt man eine Funktionsgleichung aus Bedingungen auf?",
-    "antwort": "1. Ansatz aufschreiben, z. B. $f(x) = ax^3 + bx^2 + cx + d$, und die Ableitungen bilden.\n\n2. Jede Angabe in eine Gleichung übersetzen ($f(\\dots) = \\dots$, $f'(\\dots) = \\dots$, $f''(\\dots) = \\dots$).\n\n3. Das lineare Gleichungssystem lösen und die Koeffizienten einsetzen.",
+    "antwort": "1. Ansatz aufschreiben und die Ableitungen bilden.\n\nBeispiel: $f(x) = ax^3 + bx^2 + cx + d$\n\n2. Jede Angabe in eine Gleichung übersetzen ($f(\\dots) = \\dots$, $f'(\\dots) = \\dots$, $f''(\\dots) = \\dots$).\n\n3. Das lineare Gleichungssystem lösen und die Koeffizienten einsetzen.",
     "bild": null,
     "thema": "Funktionen aufstellen"
    },
@@ -1163,7 +1154,7 @@ const KATEGORIEN = [
     "id": "002083ea14d5",
     "nr": "Funktionen18",
     "quelle": 27,
-    "frage": "Wie löst man eine Gleichung 3. Grades, bei der in jedem Summanden ein $x$ steht, z. B. $x^3 - 5x^2 + 6x = 0$?",
+    "frage": "Wie löst man eine Gleichung 3. Grades, bei der in jedem Summanden ein $x$ steht,\nz. B. $x^3 - 5x^2 + 6x = 0$?",
     "antwort": "$x$ ausklammern:\n\n$$x \\cdot (x^2 - 5x + 6) = 0$$\n\nSatz vom Nullprodukt: Ein Produkt ist null, wenn ein Faktor null ist.\n\n1. Fall: $x_1 = 0$\n\n2. Fall: $x^2 - 5x + 6 = 0$\n\nMit der pq-Formel lösen:\n\n$$x_{2,3} = \\frac{5}{2} \\pm \\sqrt{\\frac{25}{4} - 6} = \\frac{5}{2} \\pm \\frac{1}{2}$$\n\nAlso $x_2 = 2$ und $x_3 = 3$.",
     "bild": null,
     "thema": "Gleichungen lösen"
@@ -1173,7 +1164,7 @@ const KATEGORIEN = [
     "nr": "Funktionen19",
     "quelle": 29,
     "frage": "Wie löst man eine Gleichung der Form $ax^4 + bx^2 + c = 0$?",
-    "antwort": "Mit Substitution: $z = x^2$ setzen. Dann entsteht $az^2 + bz + c = 0$.\n\nDiese quadratische Gleichung lösen und zurück einsetzen: $x = \\pm\\sqrt{z}$ (nur für $z \\geq 0$).\n\nBeispiel: $x^4 - 10x^2 + 9 = 0$ ergibt $z = 9$ oder $z = 1$, also $x = \\pm 3$ und $x = \\pm 1$.",
+    "antwort": "Mit Substitution: $z = x^2$ setzen.\n\nDann entsteht $az^2 + bz + c = 0$.\n\nDiese quadratische Gleichung lösen und zurück einsetzen:\n\n$x = \\pm\\sqrt{z}$ (nur für $z \\geq 0$)\n\nBeispiel: $x^4 - 10x^2 + 9 = 0$\n\nergibt $z = 9$ oder $z = 1$,\n\nalso $x = \\pm 3$ und $x = \\pm 1$.",
     "bild": null,
     "thema": "Gleichungen lösen"
    },
@@ -1200,7 +1191,7 @@ const KATEGORIEN = [
     "nr": "Funktionen22",
     "quelle": 32,
     "frage": "Wie hilft die Symmetrie beim Aufstellen einer Funktion?",
-    "antwort": "Man lässt die Potenzen weg, die nicht passen. So braucht man weniger Bedingungen.\n\n3. Grades, symmetrisch zum Ursprung: $f(x) = ax^3 + cx$\n\n4. Grades, symmetrisch zur y-Achse: $f(x) = ax^4 + bx^2 + c$",
+    "antwort": "Man lässt die Potenzen weg, die nicht passen.\n\nSo braucht man weniger Bedingungen.\n\n3. Grades, symmetrisch zum Ursprung: $f(x) = ax^3 + cx$\n\n4. Grades, symmetrisch zur y-Achse: $f(x) = ax^4 + bx^2 + c$",
     "bild": null,
     "thema": "Symmetrie"
    },
@@ -1281,7 +1272,7 @@ const KATEGORIEN = [
     "nr": "Funktionen31",
     "quelle": 39,
     "frage": "Wie löst man eine Extremwertaufgabe (Mini-Max-Aufgabe)?",
-    "antwort": "1. Skizze machen. Die Größe aufschreiben, die möglichst groß oder klein werden soll (Zielfunktion).\n\n2. Mit einer Nebenbedingung alles auf eine Variable bringen.\n\n3. Ableiten, $A'(u) = 0$ setzen und lösen.\n\n4. Mit $A''(u)$ prüfen, ob es ein Maximum oder Minimum ist. Ränder nicht vergessen.",
+    "antwort": "1. Skizze machen.\n\nDie Größe aufschreiben, die möglichst groß oder klein werden soll (Zielfunktion).\n\n2. Mit einer Nebenbedingung alles auf eine Variable bringen.\n\n3. Ableiten, $A'(u) = 0$ setzen und lösen.\n\n4. Mit $A''(u)$ prüfen, ob es ein Maximum oder Minimum ist.\n\nRänder nicht vergessen.",
     "bild": null,
     "thema": "Extremwertaufgaben"
    },
@@ -1290,7 +1281,7 @@ const KATEGORIEN = [
     "nr": "Funktionen32",
     "quelle": 40,
     "frage": "Was ist eine Kurvenschar?",
-    "antwort": "Viele Kurven, deren Gleichung außer $x$ noch einen Parameter enthält, z. B. $f_a(x) = x^3 - a x$. Zu jedem Wert von $a$ gehört eine Kurve der Schar.",
+    "antwort": "Viele Kurven, deren Gleichung außer $x$ noch einen Parameter enthält.\n\nBeispiel: $f_a(x) = x^3 - a x$\n\nZu jedem Wert von $a$ gehört eine Kurve der Schar.",
     "bild": "f_kurvenschar.png",
     "thema": "Kurvenscharen"
    },
@@ -1443,7 +1434,7 @@ const KATEGORIEN = [
     "nr": "Analysis15",
     "quelle": 33,
     "frage": "Womit beschreibt man die momentane Änderungsrate einer Funktion $f$?",
-    "antwort": "Mit der 1. Ableitung $f'(x)$. Sie gibt an, wie stark sich $f$ an der Stelle $x$ gerade ändert.",
+    "antwort": "Mit der 1. Ableitung $f'(x)$.\n\nSie gibt an, wie stark sich $f$ an der Stelle $x$ gerade ändert.",
     "bild": null,
     "thema": "Differentialrechnung"
    },
@@ -1506,7 +1497,7 @@ const KATEGORIEN = [
     "nr": "Analysis22",
     "quelle": 40,
     "frage": "Wie bekommt man die Steigung $m_n$ der Normalen im Punkt $P(u \\mid f(u))$?",
-    "antwort": "Die Normale steht senkrecht auf der Tangente. Ihre Steigung ist der negative Kehrwert der Tangentensteigung:\n\n$$m_n = -\\frac{1}{m_t} = -\\frac{1}{f'(u)}$$\n\n(nur wenn $f'(u) \\neq 0$)",
+    "antwort": "Die Normale steht senkrecht auf der Tangente.\n\nIhre Steigung ist der negative Kehrwert der Tangentensteigung:\n\n$$m_n = -\\frac{1}{m_t} = -\\frac{1}{f'(u)}$$\n\n(nur wenn $f'(u) \\neq 0$)",
     "bild": null,
     "thema": "Kurvendiskussion"
    },
@@ -1686,7 +1677,7 @@ const KATEGORIEN = [
     "nr": "Analysis42",
     "quelle": 60,
     "frage": "Wie sieht der Graph von $f(x) = \\frac{1}{x}$ aus?",
-    "antwort": "Eine Hyperbel mit zwei Ästen. Bei $x = 0$ ist sie nicht definiert. Sie nähert sich beiden Achsen an.",
+    "antwort": "Eine Hyperbel mit zwei Ästen.\n\nBei $x = 0$ ist sie nicht definiert.\n\nSie nähert sich beiden Achsen an.",
     "bild": "a_1x.png",
     "thema": "Funktionsgraphen"
    },
@@ -1695,7 +1686,7 @@ const KATEGORIEN = [
     "nr": "Analysis43",
     "quelle": 61,
     "frage": "Wie sieht der Graph von $f(x) = \\frac{1}{x^2}$ aus?",
-    "antwort": "Zwei Äste, beide oberhalb der x-Achse und symmetrisch zur y-Achse. Bei $x = 0$ ist die Funktion nicht definiert.",
+    "antwort": "Zwei Äste, beide oberhalb der x-Achse und symmetrisch zur y-Achse.\n\nBei $x = 0$ ist die Funktion nicht definiert.",
     "bild": "a_1x2.png",
     "thema": "Funktionsgraphen"
    },
@@ -1713,7 +1704,7 @@ const KATEGORIEN = [
     "nr": "Analysis45",
     "quelle": 63,
     "frage": "Wie sieht der Graph von $f(x) = e^{-x}$ aus?",
-    "antwort": "Das Spiegelbild von $e^x$ an der y-Achse: Er geht durch $(0 \\mid 1)$ und fällt nach rechts gegen null.",
+    "antwort": "Das Spiegelbild von $e^x$ an der y-Achse.\n\nDer Graph geht durch $(0 \\mid 1)$ und fällt nach rechts gegen null.",
     "bild": "a_emx.png",
     "thema": "Funktionsgraphen"
    },
@@ -1722,7 +1713,7 @@ const KATEGORIEN = [
     "nr": "Analysis46",
     "quelle": 64,
     "frage": "Wie sieht der Graph von $f(x) = \\sin x$ aus?",
-    "antwort": "Eine Welle zwischen $-1$ und $1$, die durch den Ursprung geht. Sie wiederholt sich alle $2\\pi$.",
+    "antwort": "Eine Welle zwischen $-1$ und $1$, die durch den Ursprung geht.\n\nSie wiederholt sich alle $2\\pi$.",
     "bild": "a_sin.png",
     "thema": "Funktionsgraphen"
    },
@@ -1731,7 +1722,7 @@ const KATEGORIEN = [
     "nr": "Analysis47",
     "quelle": 65,
     "frage": "Wie sieht der Graph von $f(x) = \\cos x$ aus?",
-    "antwort": "Eine Welle zwischen $-1$ und $1$, die bei $(0 \\mid 1)$ beginnt. Sie wiederholt sich alle $2\\pi$.",
+    "antwort": "Eine Welle zwischen $-1$ und $1$, die bei $(0 \\mid 1)$ beginnt.\n\nSie wiederholt sich alle $2\\pi$.",
     "bild": "a_cos.png",
     "thema": "Funktionsgraphen"
    },
@@ -2136,7 +2127,7 @@ const KATEGORIEN = [
     "nr": "Vektoren21",
     "quelle": 21,
     "frage": "Wie prüft man, ob ein Punkt $Q$ auf der Geraden $g: \\vec{x} = \\vec{p} + \\lambda \\cdot \\vec{u}$ liegt?",
-    "antwort": "Mit der Punktprobe: Man setzt den Ortsvektor von $Q$ für $\\vec{x}$ ein:\n\n$$\\vec{q} = \\vec{p} + \\lambda \\cdot \\vec{u}$$\n\nGibt es ein passendes $\\lambda$ (in allen drei Zeilen dasselbe), liegt $Q$ auf $g$. Gibt es einen Widerspruch, liegt $Q$ nicht auf $g$.",
+    "antwort": "Mit der Punktprobe: Man setzt den Ortsvektor von $Q$ für $\\vec{x}$ ein:\n\n$$\\vec{q} = \\vec{p} + \\lambda \\cdot \\vec{u}$$\n\nGibt es ein passendes $\\lambda$ (in allen drei Zeilen dasselbe), liegt $Q$ auf $g$.\n\nGibt es einen Widerspruch, liegt $Q$ nicht auf $g$.",
     "bild": null,
     "thema": "Geraden"
    },
@@ -2172,7 +2163,7 @@ const KATEGORIEN = [
     "nr": "Vektoren25",
     "quelle": 25,
     "frage": "Wie findet man heraus, wie zwei Geraden $g$ und $h$ zueinander liegen?",
-    "antwort": "Zuerst prüft man, ob die Richtungsvektoren Vielfache voneinander sind.\n\nJa: $g$ und $h$ sind parallel oder identisch. Dann prüft man mit der Punktprobe, ob der Stützpunkt der einen Geraden auf der anderen liegt (dann identisch).\n\nNein: $g$ und $h$ schneiden sich oder sind windschief. Dann setzt man die Geradengleichungen gleich und löst das Gleichungssystem. Eine Lösung bedeutet Schnittpunkt, ein Widerspruch bedeutet windschief.",
+    "antwort": "Zuerst prüft man, ob die Richtungsvektoren Vielfache voneinander sind.\n\n**Ja:** $g$ und $h$ sind parallel oder identisch.\n\nDann prüft man mit der Punktprobe, ob der Stützpunkt der einen Geraden auf der anderen liegt (dann identisch).\n\n**Nein:** $g$ und $h$ schneiden sich oder sind windschief.\n\nDann setzt man die Geradengleichungen gleich und löst das Gleichungssystem.\n\nEine Lösung bedeutet Schnittpunkt.\n\nEin Widerspruch bedeutet windschief.",
     "bild": null,
     "thema": "Geraden"
    },
@@ -2190,7 +2181,7 @@ const KATEGORIEN = [
     "nr": "Vektoren27",
     "quelle": 27,
     "frage": "Was ist eine Geradenschar?",
-    "antwort": "Viele Geraden, deren Gleichung außer $\\lambda$ noch einen weiteren Parameter enthält, den Scharparameter. Zu jedem Wert dieses Parameters gehört eine Gerade.\n\nBeispiel mit Scharparameter $a$:\n\n$$g_a: \\; \\vec{x} = \\begin{pmatrix} a \\\\ 0 \\\\ 1 \\end{pmatrix} + \\lambda \\cdot \\begin{pmatrix} 0 \\\\ a \\\\ 2 \\end{pmatrix}$$",
+    "antwort": "Viele Geraden, deren Gleichung außer $\\lambda$ noch einen weiteren Parameter enthält, den Scharparameter.\n\nZu jedem Wert dieses Parameters gehört eine Gerade.\n\nBeispiel mit Scharparameter $a$:\n\n$$g_a: \\; \\vec{x} = \\begin{pmatrix} a \\\\ 0 \\\\ 1 \\end{pmatrix} + \\lambda \\cdot \\begin{pmatrix} 0 \\\\ a \\\\ 2 \\end{pmatrix}$$",
     "bild": null,
     "thema": "Geraden"
    },
@@ -2208,7 +2199,7 @@ const KATEGORIEN = [
     "nr": "Vektoren29",
     "quelle": 29,
     "frage": "Wie lautet die Gleichung einer Ebene $E$ durch den Punkt $P$ in Parameterform?",
-    "antwort": "$$E: \\; \\vec{x} = \\vec{p} + \\lambda \\cdot \\vec{u} + \\mu \\cdot \\vec{v}, \\quad \\lambda, \\mu \\in \\mathbb{R}$$\n\n$\\vec{p}$: Stützvektor, $\\vec{u}$ und $\\vec{v}$: Spannvektoren (keine Vielfachen voneinander)",
+    "antwort": "$$E: \\; \\vec{x} = \\vec{p} + \\lambda \\cdot \\vec{u} + \\mu \\cdot \\vec{v}, \\quad \\lambda, \\mu \\in \\mathbb{R}$$\n\n$\\vec{p}$: Stützvektor\n\n$\\vec{u}$ und $\\vec{v}$: Spannvektoren (keine Vielfachen voneinander)",
     "bild": "v_ebene.png",
     "thema": "Ebenen"
    },
@@ -2216,8 +2207,8 @@ const KATEGORIEN = [
     "id": "2b8dcd23a8da",
     "nr": "Vektoren30",
     "quelle": 30,
-    "frage": "Wie stellt man die Parameterform einer Ebene auf, wenn drei Punkte $A$, $B$ und $C$ der Ebene gegeben sind?",
-    "antwort": "Stützvektor: Ortsvektor von $A$. Spannvektoren: $\\overrightarrow{AB}$ und $\\overrightarrow{AC}$.\n\n$$E: \\; \\vec{x} = \\vec{a} + \\lambda \\cdot \\overrightarrow{AB} + \\mu \\cdot \\overrightarrow{AC}$$\n\nDie drei Punkte dürfen nicht auf einer Geraden liegen.",
+    "frage": "Wie stellt man die Parameterform einer Ebene auf,\nwenn drei Punkte $A$, $B$ und $C$ der Ebene gegeben sind?",
+    "antwort": "Stützvektor: Ortsvektor von $A$\n\nSpannvektoren: $\\overrightarrow{AB}$ und $\\overrightarrow{AC}$\n\n$$E: \\; \\vec{x} = \\vec{a} + \\lambda \\cdot \\overrightarrow{AB} + \\mu \\cdot \\overrightarrow{AC}$$\n\nDie drei Punkte dürfen nicht auf einer Geraden liegen.",
     "bild": null,
     "thema": "Ebenen"
    },
@@ -2225,8 +2216,8 @@ const KATEGORIEN = [
     "id": "0252dd957b77",
     "nr": "Vektoren31",
     "quelle": 31,
-    "frage": "Wie stellt man die Parameterform einer Ebene auf, wenn ein Punkt $P$ und eine Gerade $g: \\vec{x} = \\vec{a} + \\lambda \\cdot \\vec{u}$ in der Ebene liegen?",
-    "antwort": "Stützvektor: Stützpunkt $A$ der Geraden. Spannvektoren: Richtungsvektor $\\vec{u}$ und $\\overrightarrow{AP}$.\n\n$$E: \\; \\vec{x} = \\vec{a} + \\lambda \\cdot \\vec{u} + \\mu \\cdot \\overrightarrow{AP}$$",
+    "frage": "Wie stellt man die Parameterform einer Ebene auf,\nwenn ein Punkt $P$ und eine Gerade $g: \\vec{x} = \\vec{a} + \\lambda \\cdot \\vec{u}$ in der Ebene liegen?",
+    "antwort": "Stützvektor: Stützpunkt $A$ der Geraden\n\nSpannvektoren: Richtungsvektor $\\vec{u}$ und $\\overrightarrow{AP}$\n\n$$E: \\; \\vec{x} = \\vec{a} + \\lambda \\cdot \\vec{u} + \\mu \\cdot \\overrightarrow{AP}$$",
     "bild": null,
     "thema": "Ebenen"
    },
@@ -2234,8 +2225,8 @@ const KATEGORIEN = [
     "id": "b7d13f677920",
     "nr": "Vektoren32",
     "quelle": 32,
-    "frage": "Wie stellt man die Parameterform einer Ebene auf, wenn zwei Geraden gegeben sind, die sich schneiden?",
-    "antwort": "Stützvektor: ein Punkt einer der Geraden oder der Schnittpunkt $S$. Spannvektoren: die beiden Richtungsvektoren $\\vec{u}_1$ und $\\vec{u}_2$.\n\n$$E: \\; \\vec{x} = \\vec{s} + \\lambda \\cdot \\vec{u}_1 + \\mu \\cdot \\vec{u}_2$$",
+    "frage": "Wie stellt man die Parameterform einer Ebene auf,\nwenn zwei Geraden gegeben sind, die sich schneiden?",
+    "antwort": "Stützvektor: ein Punkt einer der Geraden oder der Schnittpunkt $S$\n\nSpannvektoren: die beiden Richtungsvektoren $\\vec{u}_1$ und $\\vec{u}_2$\n\n$$E: \\; \\vec{x} = \\vec{s} + \\lambda \\cdot \\vec{u}_1 + \\mu \\cdot \\vec{u}_2$$",
     "bild": null,
     "thema": "Ebenen"
    },
@@ -2243,8 +2234,8 @@ const KATEGORIEN = [
     "id": "68fc24098a4f",
     "nr": "Vektoren33",
     "quelle": 33,
-    "frage": "Wie stellt man die Parameterform einer Ebene auf, wenn zwei parallele Geraden $g$ und $h$ der Ebene gegeben sind?",
-    "antwort": "Stützvektor: Stützpunkt $A$ von $g$. Spannvektoren: der Richtungsvektor $\\vec{u}$ von $g$ (oder $h$) und der Verbindungsvektor $\\overrightarrow{AB}$ zum Stützpunkt $B$ von $h$.\n\n$$E: \\; \\vec{x} = \\vec{a} + \\lambda \\cdot \\overrightarrow{AB} + \\mu \\cdot \\vec{u}$$",
+    "frage": "Wie stellt man die Parameterform einer Ebene auf,\nwenn zwei parallele Geraden $g$ und $h$ der Ebene gegeben sind?",
+    "antwort": "Stützvektor: Stützpunkt $A$ von $g$\n\nSpannvektoren: der Richtungsvektor $\\vec{u}$ von $g$ (oder $h$) und der Verbindungsvektor $\\overrightarrow{AB}$ zum Stützpunkt $B$ von $h$\n\n$$E: \\; \\vec{x} = \\vec{a} + \\lambda \\cdot \\overrightarrow{AB} + \\mu \\cdot \\vec{u}$$",
     "bild": null,
     "thema": "Ebenen"
    },
@@ -2289,7 +2280,7 @@ const KATEGORIEN = [
     "nr": "Vektoren38",
     "quelle": 38,
     "frage": "Wie prüft man, ob ein Punkt $P$ in der Ebene $E: n_1 x_1 + n_2 x_2 + n_3 x_3 + k = 0$ liegt?",
-    "antwort": "Man setzt die Koordinaten von $P$ ein:\n\n$$n_1 p_1 + n_2 p_2 + n_3 p_3 + k = 0 \\; ?$$\n\nStimmt die Gleichung, liegt $P$ in $E$. Gibt es einen Widerspruch, liegt $P$ nicht in $E$.",
+    "antwort": "Man setzt die Koordinaten von $P$ ein:\n\n$$n_1 p_1 + n_2 p_2 + n_3 p_3 + k = 0 \\; ?$$\n\nStimmt die Gleichung, liegt $P$ in $E$.\n\nGibt es einen Widerspruch, liegt $P$ nicht in $E$.",
     "bild": null,
     "thema": "Ebenen"
    },
@@ -2334,7 +2325,7 @@ const KATEGORIEN = [
     "nr": "Vektoren43",
     "quelle": 43,
     "frage": "Wie bestimmt man die gegenseitige Lage von zwei Ebenen in Koordinatenform?",
-    "antwort": "Man fasst beide Gleichungen zu einem Gleichungssystem zusammen und löst es. Es gibt drei Fälle:\n\n1. Unendlich viele Lösungen, die von einem Parameter abhängen: Die Ebenen schneiden sich in einer Geraden. (Man setzt z. B. $x_3 = \\lambda$ und drückt $x_1$ und $x_2$ durch $\\lambda$ aus.)\n\n2. Widerspruch (z. B. $3 = 0$): Die Ebenen sind parallel.\n\n3. Eine Gleichung ist ein Vielfaches der anderen (am Ende z. B. $0 = 0$): Die Ebenen sind identisch.",
+    "antwort": "Man fasst beide Gleichungen zu einem Gleichungssystem zusammen und löst es.\n\nEs gibt drei Fälle:\n\n1. Unendlich viele Lösungen, die von einem Parameter abhängen: Die Ebenen schneiden sich in einer Geraden.\n\n(Man setzt z. B. $x_3 = \\lambda$ und drückt $x_1$ und $x_2$ durch $\\lambda$ aus.)\n\n2. Widerspruch (z. B. $3 = 0$): Die Ebenen sind parallel.\n\n3. Eine Gleichung ist ein Vielfaches der anderen (am Ende z. B. $0 = 0$): Die Ebenen sind identisch.",
     "bild": null,
     "thema": "Ebenen"
    },
@@ -2379,7 +2370,7 @@ const KATEGORIEN = [
     "nr": "Vektoren48",
     "quelle": 48,
     "frage": "Wie bestimmt man die gegenseitige Lage einer Geraden $g$ und einer Ebene $E$ in Koordinatenform?",
-    "antwort": "Man schreibt $g$ als allgemeinen Punkt (die Koordinaten hängen von $\\lambda$ ab), setzt ihn in $E$ ein und löst nach $\\lambda$ auf. Es gibt drei Fälle:\n\n1. Genau eine Lösung: $g$ schneidet $E$.\n\n2. Widerspruch (z. B. $3 = 0$): $g$ ist parallel zu $E$.\n\n3. Wahre Aussage (z. B. $0 = 0$): $g$ liegt in $E$.",
+    "antwort": "Man schreibt $g$ als allgemeinen Punkt (die Koordinaten hängen von $\\lambda$ ab), setzt ihn in $E$ ein und löst nach $\\lambda$ auf.\n\nEs gibt drei Fälle:\n\n1. Genau eine Lösung: $g$ schneidet $E$.\n\n2. Widerspruch (z. B. $3 = 0$): $g$ ist parallel zu $E$.\n\n3. Wahre Aussage (z. B. $0 = 0$): $g$ liegt in $E$.",
     "bild": null,
     "thema": "Geraden und Ebenen"
    },
@@ -2406,7 +2397,7 @@ const KATEGORIEN = [
     "nr": "Vektoren51",
     "quelle": 51,
     "frage": "Wie berechnet man den Abstand eines Punktes $P$ von einer Geraden $g$ mit einer Hilfsebene?",
-    "antwort": "1. Hilfsebene $E_H$ durch $P$ aufstellen, die senkrecht zu $g$ steht. Ihr Normalenvektor ist der Richtungsvektor von $g$:\n\n$$E_H: \\; \\vec{u} \\circ (\\vec{x} - \\vec{p}) = 0$$\n\n2. $E_H$ mit $g$ schneiden. Das ergibt den Lotfußpunkt $S$.\n\n3. Der Abstand ist $\\left|\\overrightarrow{SP}\\right|$.",
+    "antwort": "1. Hilfsebene $E_H$ durch $P$ aufstellen, die senkrecht zu $g$ steht.\n\nIhr Normalenvektor ist der Richtungsvektor von $g$:\n\n$$E_H: \\; \\vec{u} \\circ (\\vec{x} - \\vec{p}) = 0$$\n\n2. $E_H$ mit $g$ schneiden. Das ergibt den Lotfußpunkt $S$.\n\n3. Der Abstand ist $\\left|\\overrightarrow{SP}\\right|$.",
     "bild": "v_abstand_pg.png",
     "thema": "Abstände"
    },
@@ -2460,7 +2451,7 @@ const KATEGORIEN = [
     "nr": "Vektoren57",
     "quelle": 57,
     "frage": "Wie bestimmt man die Höhe $h$ einer Pyramide?",
-    "antwort": "Die Höhe ist der Abstand der Spitze $S$ von der Ebene, in der die Grundfläche liegt. Man berechnet ihn z. B. mit der Abstandsformel.",
+    "antwort": "Die Höhe ist der Abstand der Spitze $S$ von der Ebene, in der die Grundfläche liegt.\n\nMan berechnet ihn z. B. mit der Abstandsformel.",
     "bild": null,
     "thema": "Abstände"
    },
@@ -2469,7 +2460,7 @@ const KATEGORIEN = [
     "nr": "Vektoren58",
     "quelle": 58,
     "frage": "Wie bestimmt man die Höhe $h$ eines Parallelogramms $ABCD$?",
-    "antwort": "Die Höhe ist der Abstand des Punktes $C$ (oder $D$) von der Geraden durch $A$ und $B$. Man berechnet ihn z. B. mit einer senkrechten Hilfsebene $E_H$.",
+    "antwort": "Die Höhe ist der Abstand des Punktes $C$ (oder $D$) von der Geraden durch $A$ und $B$.\n\nMan berechnet ihn z. B. mit einer senkrechten Hilfsebene $E_H$.",
     "bild": null,
     "thema": "Abstände"
    },
@@ -2478,7 +2469,7 @@ const KATEGORIEN = [
     "nr": "Vektoren59",
     "quelle": 59,
     "frage": "Wie bestimmt man die Höhe $h$ eines Trapezes $ABCD$?",
-    "antwort": "Die Höhe ist der Abstand des Punktes $C$ (oder $D$) von der Geraden durch $A$ und $B$. Man berechnet ihn z. B. mit einer senkrechten Hilfsebene $E_H$.",
+    "antwort": "Die Höhe ist der Abstand des Punktes $C$ (oder $D$) von der Geraden durch $A$ und $B$.\n\nMan berechnet ihn z. B. mit einer senkrechten Hilfsebene $E_H$.",
     "bild": null,
     "thema": "Abstände"
    },
@@ -2487,7 +2478,7 @@ const KATEGORIEN = [
     "nr": "Vektoren60",
     "quelle": 60,
     "frage": "Wie bestimmt man die Höhe $h$ eines Dreiecks $ABC$?",
-    "antwort": "Die Höhe ist der Abstand des Punktes $C$ von der Geraden durch $A$ und $B$. Man berechnet ihn z. B. mit einer senkrechten Hilfsebene $E_H$.",
+    "antwort": "Die Höhe ist der Abstand des Punktes $C$ von der Geraden durch $A$ und $B$.\n\nMan berechnet ihn z. B. mit einer senkrechten Hilfsebene $E_H$.",
     "bild": "v_hoehe_dreieck.png",
     "thema": "Abstände"
    },
@@ -2514,7 +2505,7 @@ const KATEGORIEN = [
     "nr": "Vektoren63",
     "quelle": 63,
     "frage": "Wie berechnet man den Schnittwinkel einer Geraden $g$ und einer Ebene $E$?",
-    "antwort": "Mit dem Normalenvektor $\\vec{n}$ der Ebene und dem Richtungsvektor $\\vec{u}$ der Geraden. Achtung, hier steht der Sinus:\n\n$$\\sin\\varphi = \\frac{|\\vec{n} \\circ \\vec{u}|}{|\\vec{n}| \\cdot |\\vec{u}|}$$",
+    "antwort": "Mit dem Normalenvektor $\\vec{n}$ der Ebene und dem Richtungsvektor $\\vec{u}$ der Geraden.\n\nAchtung, hier steht der Sinus:\n\n$$\\sin\\varphi = \\frac{|\\vec{n} \\circ \\vec{u}|}{|\\vec{n}| \\cdot |\\vec{u}|}$$",
     "bild": null,
     "thema": "Winkel"
    },
@@ -2568,7 +2559,7 @@ const KATEGORIEN = [
     "nr": "Vektoren69",
     "quelle": 69,
     "frage": "Wie spiegelt man eine Gerade $g$ an einer Ebene $E$, wenn $g$ die Ebene schneidet?",
-    "antwort": "1. Schnittpunkt $S$ von $g$ und $E$ bestimmen. Er bleibt bei der Spiegelung fest.\n\n2. Einen weiteren Punkt $A$ von $g$ wählen. Lotgerade $l: \\vec{x} = \\vec{a} + \\lambda \\cdot \\vec{n}$ mit $E$ schneiden, das ergibt $F$.\n\n3. $A$ an $F$ spiegeln: $\\overrightarrow{OA^*} = \\overrightarrow{OA} + 2 \\cdot \\overrightarrow{AF}$\n\n4. Die Spiegelgerade geht durch $S$ und $A^*$:\n\n$$g^*: \\; \\vec{x} = \\vec{a^*} + \\mu \\cdot \\overrightarrow{SA^*}$$",
+    "antwort": "1. Schnittpunkt $S$ von $g$ und $E$ bestimmen.\n\nEr bleibt bei der Spiegelung fest.\n\n2. Einen weiteren Punkt $A$ von $g$ wählen.\n\nLotgerade $l: \\vec{x} = \\vec{a} + \\lambda \\cdot \\vec{n}$ mit $E$ schneiden, das ergibt $F$.\n\n3. $A$ an $F$ spiegeln: $\\overrightarrow{OA^*} = \\overrightarrow{OA} + 2 \\cdot \\overrightarrow{AF}$\n\n4. Die Spiegelgerade geht durch $S$ und $A^*$:\n\n$$g^*: \\; \\vec{x} = \\vec{a^*} + \\mu \\cdot \\overrightarrow{SA^*}$$",
     "bild": null,
     "thema": "Spiegelungen"
    },
@@ -2667,7 +2658,7 @@ const KATEGORIEN = [
     "nr": "Stochastik9",
     "quelle": 9,
     "frage": "Wie berechnet man den Erwartungswert einer Zufallsgröße $X$?",
-    "antwort": "$X$ kann die Werte $x_1, x_2, \\dots, x_n$ annehmen. Jeder Wert wird mit seiner Wahrscheinlichkeit multipliziert, dann wird alles addiert:\n\n$$E(X) = \\sum_{i=1}^{n} x_i \\cdot P(X = x_i)$$",
+    "antwort": "$X$ kann die Werte $x_1, x_2, \\dots, x_n$ annehmen.\n\nJeder Wert wird mit seiner Wahrscheinlichkeit multipliziert, dann wird alles addiert:\n\n$$E(X) = \\sum_{i=1}^{n} x_i \\cdot P(X = x_i)$$",
     "bild": null,
     "thema": "Erwartungswert"
    },
@@ -2685,7 +2676,7 @@ const KATEGORIEN = [
     "nr": "Stochastik11",
     "quelle": 11,
     "frage": "Wie berechnet man die Varianz einer Zufallsgröße $X$?",
-    "antwort": "$X$ nimmt die Werte $x_1, \\dots, x_n$ an. Man addiert die quadrierten Abstände zum Erwartungswert, jeweils mal ihre Wahrscheinlichkeit:\n\n$$\\operatorname{Var}(X) = \\sum_{i=1}^{n} \\big(x_i - E(X)\\big)^2 \\cdot P(X = x_i)$$",
+    "antwort": "$X$ nimmt die Werte $x_1, \\dots, x_n$ an.\n\nMan addiert die quadrierten Abstände zum Erwartungswert, jeweils mal ihre Wahrscheinlichkeit:\n\n$$\\operatorname{Var}(X) = \\sum_{i=1}^{n} \\big(x_i - E(X)\\big)^2 \\cdot P(X = x_i)$$",
     "bild": null,
     "thema": "Erwartungswert"
    },
@@ -2703,7 +2694,7 @@ const KATEGORIEN = [
     "nr": "Stochastik13",
     "quelle": 13,
     "frage": "Was ist ein Bernoulli-Experiment?",
-    "antwort": "Ein Zufallsexperiment mit genau zwei möglichen Ergebnissen, Treffer oder Niete. Beispiel: Münzwurf mit Kopf oder Zahl.",
+    "antwort": "Ein Zufallsexperiment mit genau zwei möglichen Ergebnissen: Treffer oder Niete.\n\nBeispiel: Münzwurf mit Kopf oder Zahl.",
     "bild": null,
     "thema": "Binomialverteilung"
    },
@@ -2712,7 +2703,7 @@ const KATEGORIEN = [
     "nr": "Stochastik14",
     "quelle": 14,
     "frage": "Was ist eine Bernoulli-Kette der Länge $n$?",
-    "antwort": "Man führt dasselbe Bernoulli-Experiment $n$-mal hintereinander aus, und die Durchgänge beeinflussen sich nicht.",
+    "antwort": "Man führt dasselbe Bernoulli-Experiment $n$-mal hintereinander aus.\n\nDie Durchgänge beeinflussen sich nicht.",
     "bild": null,
     "thema": "Binomialverteilung"
    },
@@ -2738,7 +2729,7 @@ const KATEGORIEN = [
     "id": "d8b204987fe5",
     "nr": "Stochastik17",
     "quelle": 17,
-    "frage": "Wie berechnet man bei einer binomialverteilten Zufallsgröße $X$ die Wahrscheinlichkeit für genau $k$ Treffer?",
+    "frage": "Wie berechnet man bei einer binomialverteilten Zufallsgröße $X$\ndie Wahrscheinlichkeit für genau $k$ Treffer?",
     "antwort": "$$P(X = k) = \\binom{n}{k} \\cdot p^k \\cdot (1 - p)^{n-k}$$",
     "bild": null,
     "thema": "Binomialverteilung"
@@ -2747,7 +2738,7 @@ const KATEGORIEN = [
     "id": "45468c402913",
     "nr": "Stochastik18",
     "quelle": 18,
-    "frage": "Wie berechnet man bei einer binomialverteilten Zufallsgröße $X$ die Wahrscheinlichkeit für höchstens $k$ Treffer?",
+    "frage": "Wie berechnet man bei einer binomialverteilten Zufallsgröße $X$\ndie Wahrscheinlichkeit für höchstens $k$ Treffer?",
     "antwort": "Man addiert die Wahrscheinlichkeiten von $0$ bis $k$ Treffern:\n\n$$\\begin{aligned} P(X \\leq k) &= P(X = 0) + P(X = 1) \\\\ &\\quad + \\dots + P(X = k) \\end{aligned}$$",
     "bild": null,
     "thema": "Binomialverteilung"
@@ -2756,7 +2747,7 @@ const KATEGORIEN = [
     "id": "3607bae0158c",
     "nr": "Stochastik19",
     "quelle": 19,
-    "frage": "Wie berechnet man bei einer binomialverteilten Zufallsgröße $X$ die Wahrscheinlichkeit für mindestens $k$ Treffer?",
+    "frage": "Wie berechnet man bei einer binomialverteilten Zufallsgröße $X$\ndie Wahrscheinlichkeit für mindestens $k$ Treffer?",
     "antwort": "$$\\begin{aligned} P(X \\geq k) &= P(X = k) + P(X = k+1) \\\\ &\\quad + \\dots + P(X = n) \\end{aligned}$$\n\noder schneller mit dem Gegenereignis:\n\n$$P(X \\geq k) = 1 - P(X \\leq k - 1)$$",
     "bild": null,
     "thema": "Binomialverteilung"
@@ -2765,7 +2756,7 @@ const KATEGORIEN = [
     "id": "a7f9ea4114eb",
     "nr": "Stochastik20",
     "quelle": 20,
-    "frage": "Wie berechnet man bei einer binomialverteilten Zufallsgröße $X$ die Wahrscheinlichkeit für weniger als $k$ Treffer?",
+    "frage": "Wie berechnet man bei einer binomialverteilten Zufallsgröße $X$\ndie Wahrscheinlichkeit für weniger als $k$ Treffer?",
     "antwort": "Weniger als $k$ heißt höchstens $k - 1$:\n\n$$P(X < k) = P(X \\leq k - 1)$$",
     "bild": null,
     "thema": "Binomialverteilung"
@@ -2774,7 +2765,7 @@ const KATEGORIEN = [
     "id": "c98e618f6772",
     "nr": "Stochastik21",
     "quelle": 21,
-    "frage": "Wie berechnet man bei einer binomialverteilten Zufallsgröße $X$ die Wahrscheinlichkeit für mehr als $k$ Treffer?",
+    "frage": "Wie berechnet man bei einer binomialverteilten Zufallsgröße $X$\ndie Wahrscheinlichkeit für mehr als $k$ Treffer?",
     "antwort": "Mit dem Gegenereignis „höchstens $k$“:\n\n$$P(X > k) = 1 - P(X \\leq k)$$",
     "bild": null,
     "thema": "Binomialverteilung"
@@ -2783,7 +2774,7 @@ const KATEGORIEN = [
     "id": "7190c22ff132",
     "nr": "Stochastik22",
     "quelle": 22,
-    "frage": "Wie berechnet man bei einer binomialverteilten Zufallsgröße $X$ die Wahrscheinlichkeit für mindestens $k_1$ und höchstens $k_2$ Treffer?",
+    "frage": "Wie berechnet man bei einer binomialverteilten Zufallsgröße $X$\ndie Wahrscheinlichkeit für mindestens $k_1$ und höchstens $k_2$ Treffer?",
     "antwort": "$$P(k_1 \\leq X \\leq k_2)$$\n\n$$= P(X \\leq k_2) - P(X \\leq k_1 - 1)$$",
     "bild": null,
     "thema": "Binomialverteilung"
@@ -2792,7 +2783,7 @@ const KATEGORIEN = [
     "id": "3b6091148acf",
     "nr": "Stochastik23",
     "quelle": 23,
-    "frage": "Wie groß ist der Erwartungswert $\\mu$ einer binomialverteilten Zufallsgröße mit den Parametern $n$ und $p$?",
+    "frage": "Wie groß ist der Erwartungswert $\\mu$ einer binomialverteilten Zufallsgröße\nmit den Parametern $n$ und $p$?",
     "antwort": "$$E(X) = \\mu = n \\cdot p$$",
     "bild": null,
     "thema": "Binomialverteilung"
@@ -2801,7 +2792,7 @@ const KATEGORIEN = [
     "id": "9ad894f554f5",
     "nr": "Stochastik24",
     "quelle": 24,
-    "frage": "Wie groß ist die Standardabweichung $\\sigma$ einer binomialverteilten Zufallsgröße mit den Parametern $n$ und $p$?",
+    "frage": "Wie groß ist die Standardabweichung $\\sigma$ einer binomialverteilten Zufallsgröße\nmit den Parametern $n$ und $p$?",
     "antwort": "$$\\sigma = \\sqrt{n \\cdot p \\cdot (1 - p)}$$",
     "bild": null,
     "thema": "Binomialverteilung"
@@ -2811,7 +2802,7 @@ const KATEGORIEN = [
     "nr": "Stochastik25",
     "quelle": 25,
     "frage": "Welche Hypothesen stellt man bei einem Hypothesentest auf?",
-    "antwort": "Eine Nullhypothese $H_0$ und als ihr Gegenteil die Alternativhypothese $H_1$. Die beiden Aussagen müssen sich immer widersprechen.",
+    "antwort": "Eine Nullhypothese $H_0$ und als ihr Gegenteil die Alternativhypothese $H_1$.\n\nDie beiden Aussagen müssen sich immer widersprechen.",
     "bild": null,
     "thema": "Hypothesentests"
    },
@@ -2829,7 +2820,7 @@ const KATEGORIEN = [
     "nr": "Stochastik27",
     "quelle": 27,
     "frage": "Wie geht man beim Testen einer Nullhypothese $H_0$ vor?",
-    "antwort": "1. Nullhypothese $H_0$ und Alternativhypothese $H_1$ aufschreiben. Daraus sieht man, ob der Test linksseitig, rechtsseitig oder zweiseitig ist.\n\n2. Stichprobenumfang $n$ und Signifikanzniveau $\\alpha^*$ festlegen.\n\n3. Den Ablehnungsbereich $\\overline{A}$ bestimmen.\n\n4. Liegt das Ergebnis der Stichprobe im Ablehnungsbereich, wird $H_0$ verworfen.",
+    "antwort": "1. Nullhypothese $H_0$ und Alternativhypothese $H_1$ aufschreiben.\n\nDaraus sieht man, ob der Test linksseitig, rechtsseitig oder zweiseitig ist.\n\n2. Stichprobenumfang $n$ und Signifikanzniveau $\\alpha^*$ festlegen.\n\n3. Den Ablehnungsbereich $\\overline{A}$ bestimmen.\n\n4. Liegt das Ergebnis der Stichprobe im Ablehnungsbereich, wird $H_0$ verworfen.",
     "bild": null,
     "thema": "Hypothesentests"
    },
@@ -2847,7 +2838,7 @@ const KATEGORIEN = [
     "nr": "Stochastik29",
     "quelle": 29,
     "frage": "Wie berechnet man die Wahrscheinlichkeit für den Fehler 1. Art?",
-    "antwort": "$$\\alpha = P(X \\in \\overline{A})$$\n\n$\\overline{A}$ ist der Ablehnungsbereich. Man rechnet mit der Wahrscheinlichkeit $p$ aus $H_0$.",
+    "antwort": "$$\\alpha = P(X \\in \\overline{A})$$\n\n$\\overline{A}$ ist der Ablehnungsbereich.\n\nMan rechnet mit der Wahrscheinlichkeit $p$ aus $H_0$.",
     "bild": null,
     "thema": "Hypothesentests"
    },
@@ -2865,7 +2856,7 @@ const KATEGORIEN = [
     "nr": "Stochastik31",
     "quelle": 31,
     "frage": "Wie berechnet man die Wahrscheinlichkeit für den Fehler 2. Art?",
-    "antwort": "$$\\beta = 1 - P(X \\in \\overline{A})$$\n\n$\\overline{A}$ ist der Ablehnungsbereich. Man rechnet mit der tatsächlichen Wahrscheinlichkeit $p$ (nicht mit der aus $H_0$).",
+    "antwort": "$$\\beta = 1 - P(X \\in \\overline{A})$$\n\n$\\overline{A}$ ist der Ablehnungsbereich.\n\nMan rechnet mit der tatsächlichen Wahrscheinlichkeit $p$ (nicht mit der aus $H_0$).",
     "bild": null,
     "thema": "Hypothesentests"
    },
@@ -2892,7 +2883,7 @@ const KATEGORIEN = [
     "nr": "Stochastik34",
     "quelle": 34,
     "frage": "Wie bestimmt man den Ablehnungsbereich $\\overline{A}$ eines linksseitigen Tests?",
-    "antwort": "$\\overline{A} = \\{0; \\dots; g\\}$. Man sucht das größte $g$, für das gilt:\n\n$$P(X \\leq g) \\leq \\alpha^*$$",
+    "antwort": "$\\overline{A} = \\{0; \\dots; g\\}$\n\nMan sucht das größte $g$, für das gilt:\n\n$$P(X \\leq g) \\leq \\alpha^*$$",
     "bild": null,
     "thema": "Hypothesentests"
    },
@@ -2901,7 +2892,7 @@ const KATEGORIEN = [
     "nr": "Stochastik35",
     "quelle": 35,
     "frage": "Wie bestimmt man den Ablehnungsbereich $\\overline{A}$ eines rechtsseitigen Tests?",
-    "antwort": "$\\overline{A} = \\{g; \\dots; n\\}$. Man sucht das kleinste $g$, für das gilt:\n\n$$P(X \\geq g) \\leq \\alpha^*$$",
+    "antwort": "$\\overline{A} = \\{g; \\dots; n\\}$\n\nMan sucht das kleinste $g$, für das gilt:\n\n$$P(X \\geq g) \\leq \\alpha^*$$",
     "bild": null,
     "thema": "Hypothesentests"
    },
@@ -2928,7 +2919,7 @@ const KATEGORIEN = [
     "nr": "Stochastik38",
     "quelle": 38,
     "frage": "Wie sieht die Glockenkurve (Dichtefunktion) einer normalverteilten Zufallsgröße aus?",
-    "antwort": "Sie ist glockenförmig und symmetrisch zum Erwartungswert $\\mu$. Dort liegt der Hochpunkt, bei $\\mu - \\sigma$ und $\\mu + \\sigma$ die Wendestellen.",
+    "antwort": "Sie ist glockenförmig und symmetrisch zum Erwartungswert $\\mu$.\n\nDort liegt der Hochpunkt.\n\nBei $\\mu - \\sigma$ und $\\mu + \\sigma$ liegen die Wendestellen.",
     "bild": "s_glocke.png",
     "thema": "Normalverteilung"
    },

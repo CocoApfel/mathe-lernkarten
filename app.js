@@ -58,7 +58,7 @@ function textHtml(t) {
     .replace(/\n/g, "<br>");
 }
 function inline(text) {
-  const teile = text.split(/(\$[^$]+\$)/);
+  const teile = text.replace(/z\. B\./g, "z.\u00a0B.").split(/(\$[^$]+\$)/);
   // Bausteine: {f: tex, vor, nach} oder {t: text}
   const b = [];
   for (let i = 0; i < teile.length; i++) {
@@ -73,7 +73,7 @@ function inline(text) {
     // Ein kurzes Formelzeichen (z. B. X, E, α) bleibt beim Wort davor, damit es nicht allein in der Zeile steht.
     const sichtbar = b[i].f.replace(/\\[a-zA-Z]+/g, "").replace(/[{}\s^_]/g, "");
     if (davor && sichtbar.length <= 4 && !b[i].vor) {
-      const m = davor.t.match(/([0-9A-Za-zÄÖÜäöüß.-]+) $/);
+      const m = davor.t.match(/([0-9A-Za-zÄÖÜäöüß.\u00a0-]+) $/);
       if (m && m[1].length <= 22) { b[i].vor = m[1] + "\u00a0"; davor.t = davor.t.slice(0, -m[0].length); }
     }
   }
@@ -85,7 +85,8 @@ function inline(text) {
       const stueck = `${escape(x.vor)}${formel(x.f, false)}${escape(x.nach)}`;
       gruppe = gruppe === null ? stueck : gruppe + stueck;
       const verb = b[i + 1], naechste = b[i + 2];
-      if (kurz(x) && kurz(naechste) && !x.nach.match(/[.:;?!]/) && verb && /^\s*(und|oder|bis|bzw\.)?\s*$/.test(verb.t) && verb.t.length <= 7) {
+      // Nicht zusammenhalten, wenn an den Formeln schon Wörter hängen (sonst wird die Gruppe zu breit).
+      if (kurz(x) && kurz(naechste) && !/[A-Za-zÄÖÜäöüß]{3}/.test(x.vor + naechste.vor) && !x.nach.match(/[.:;?!]/) && verb && /^\s*(und|oder|bis|bzw\.)?\s*$/.test(verb.t) && verb.t.length <= 7) {
         gruppe += verb.t.replace(/\s+/g, "\u00a0"); i++; continue;
       }
       // Spaltenvektoren und Tabellen sind hoch: sie bekommen immer eine eigene Zeile.
