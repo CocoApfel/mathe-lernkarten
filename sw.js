@@ -2,7 +2,7 @@
 // Beim Installieren wird jede Datei frisch vom Server geholt (am Browser-Cache vorbei),
 // damit keine alte Fassung in den neuen Cache rutscht.
 // Automatisch erzeugt von werkzeuge/web_bauen.py.
-const CACHE = "matheapfel-3dc4f21c2b";
+const CACHE = "matheapfel-e620c53164";
 const DATEIEN = [
  "./",
  "HOCHLADEN.txt",
@@ -73,6 +73,29 @@ const DATEIEN = [
  "skizzen/f_tangente_punkt.png",
  "skizzen/f_trapez.png",
  "skizzen/f_wendetangente.png",
+ "skizzen/fn_exp_f.png",
+ "skizzen/fn_exp_l.png",
+ "skizzen/fn_hyperbel_f.png",
+ "skizzen/fn_hyperbel_l.png",
+ "skizzen/fn_konstant_f.png",
+ "skizzen/fn_konstant_l.png",
+ "skizzen/fn_kreis_f.png",
+ "skizzen/fn_kreis_l.png",
+ "skizzen/fn_linear_f.png",
+ "skizzen/fn_linear_l.png",
+ "skizzen/fn_parabel_f.png",
+ "skizzen/fn_parabel_l.png",
+ "skizzen/fn_polynom3_f.png",
+ "skizzen/fn_polynom3_l.png",
+ "skizzen/fn_s_kurve_f.png",
+ "skizzen/fn_s_kurve_l.png",
+ "skizzen/fn_seitlich_f.png",
+ "skizzen/fn_seitlich_l.png",
+ "skizzen/fn_senkrecht_f.png",
+ "skizzen/fn_sinus_f.png",
+ "skizzen/fn_sinus_l.png",
+ "skizzen/fn_wurzel_f.png",
+ "skizzen/fn_wurzel_l.png",
  "skizzen/g_hauptform.png",
  "skizzen/g_mittelpunkt.png",
  "skizzen/g_orthogonal.png",

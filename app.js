@@ -254,7 +254,8 @@ function lernAnsicht() {
     const bild = k.bild ? `<img src="skizzen/${encodeURIComponent(k.bild)}" alt="Skizze">` : "";
     const kopf = (s) => `<div class="oben"><i>${escape(k.thema || b.name)}</i><span>${s}</span></div>`;
     const fuss = `<div class="unten"><span class="stufe-info">${stufenPunkt(stufe(k))}${escape(stufenName(stufe(k)))}</span><span>${escape(k.nr)}</span></div>`;
-    vorne = `${kopf("Frage")}<div class="text">${absaetze(k.frage)}</div>${fuss}`;
+    const bildFrage = k.bild_frage ? `<img src="skizzen/${encodeURIComponent(k.bild_frage)}" alt="Graph">` : "";
+    vorne = `${kopf("Frage")}<div class="text">${absaetze(k.frage)}${bildFrage}</div>${fuss}`;
     hinten = `${kopf("Lösung")}<div class="text">${absaetze(k.antwort)}${bild}</div>${fuss}`;
     farbeVorne = b.frage; farbeHinten = b.antwort;
     knoepfe = `<button class="nein" id="nein">✕ Nicht gewusst</button><button class="ja" id="ja">✓ Gewusst</button>`;

@@ -1,4 +1,4 @@
-MatheApfel auf GitHub Pages aktualisieren
+MatheAppfel auf GitHub Pages aktualisieren
 
 1. Auf github.com dein Repository öffnen.
 2. "Add file" > "Upload files" wählen.
